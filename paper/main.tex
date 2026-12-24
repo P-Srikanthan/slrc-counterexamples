@@ -1,0 +1,210 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.05in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\norm}[1]{\|#1\|}
+
+\hypersetup{
+  pdftitle={The Cure to the Loneliness Epidemic: Making the Shifted Lonely Runner Less Lonely for 18 <= n <= 41},
+  pdfauthor={Shreyas Narayanan, Prahalad Srikanthan, Abhishek Sekar}
+}
+
+\title{The Cure to the Loneliness Epidemic:\\
+Making the Shifted Lonely Runner Less Lonely for $18 \le n \le 41$}
+
+\author{Shreyas Narayanan\textsuperscript{*}
+  \and Prahalad Srikanthan\textsuperscript{*}
+  \and Abhishek Sekar\textsuperscript{*}}
+
+\date{December 24, 2026}
+
+\begin{document}
+\maketitle
+\begingroup
+\makeatletter
+\let\footnotesize\small
+\renewcommand{\@makefnmark}{\hbox{\raisebox{.25ex}{*}}}
+\footnotetext[1]{The authors share first authorship.}
+\makeatother
+\endgroup
+
+\begin{abstract}
+We construct explicit rational counterexamples to the Shifted Lonely Runner Conjecture (sLRC) for every integer $n \in \{18, 19, \dots, 41\}$, narrowing the remaining open range from $[18, 94]$ to $[42, 94]$. The construction combines a pairwise-disjointness criterion motivating $p$-smooth velocity sets with a GPU-accelerated hybrid search (WalkSAT folded-boxcar global $1$-opt coupled with simultaneous softmin-hinge refinement) and exact sequential linear programming. Each of the $22$ resulting interval-cover certificates (covering all $24$ consecutive dimensions $18 \le n \le 41$) is formally verified inside the pure Lean~4.19.0 kernel with zero Mathlib dependencies, zero \texttt{sorry}, and zero extra axioms.
+\end{abstract}
+
+\section{Introduction}
+
+For $x \in \R$, let $\norm{x} := \min_{k \in \Z} |x - k|$ denote the distance from $x$ to the nearest integer. Given $n$ distinct positive integer velocities $\mathbf{v} = (v_1, \dots, v_n)$ and arbitrary initial shifts $\mathbf{s} = (s_1, \dots, s_n) \in (\R/\Z)^n$, the \emph{maximum loneliness} of a stationary runner at the origin is
+\begin{equation}\label{eq:gamma}
+\gamma(\mathbf{v}; \mathbf{s}) := \max_{t \in [0, 1)} \min_{1 \le i \le n} \norm{s_i + v_i t}.
+\end{equation}
+The classical Lonely Runner Conjecture~\cite{Wills1967,Cusick1973,BieniaGoddynGvozdjakSeboTarsi1998} asks whether $\gamma(\mathbf{v}; \mathbf{0}) \ge \frac{1}{n+1}$ for every velocity vector $\mathbf{v}$ of length $n$. Its shifted counterpart, the \emph{Shifted Lonely Runner Conjecture} (sLRC), asked whether the same lower bound $\gamma(\mathbf{v}; \mathbf{s}) \ge \frac{1}{n+1}$ continues to hold when arbitrary shifts $\mathbf{s}$ are permitted.
+
+Recent breakthroughs established that sLRC is false in both small and large dimensions:
+\begin{itemize}
+    \item For $n \le 4$, sLRC holds (see~\cite{BlancoCriadoSantos2026} for discussion and references).
+    \item For $5 \le n \le 17$, Blanco, Criado, and Santos~\cite{BlancoCriadoSantos2026} disproved sLRC via covering radii of lattice zonotopes.
+    \item For $n \ge 95$, Poliakova~\cite{Poliakova2026} disproved sLRC via local uniform replacement rules, proving that the reciprocal excess $E_n$ defined by $\inf_{\mathbf{v},\mathbf{s}} \gamma(\mathbf{v};\mathbf{s}) = \frac{1}{n+1+E_n}$ satisfies $E_n \ge 1$ for all $n \ge 95$ and $E_n \ge \lfloor n/287 \rfloor$ asymptotically.
+\end{itemize}
+This left the finite interval $n \in [18, 94]$ (77 dimensions) open. In this note we resolve the first $24$ consecutive cases of that gap.
+
+\begin{theorem}\label{thm:main}
+For every integer $n \in \{18, 19, \dots, 41\}$, there exist distinct positive integer velocities $\mathbf{v} \in \Z_{>0}^n$ and rational shifts $\mathbf{s} \in \Q^n$ such that
+\[
+\gamma(\mathbf{v}; \mathbf{s}) < \frac{1}{n+1}.
+\]
+Consequently, the Shifted Lonely Runner Conjecture fails for all $n \in [5, 41] \cup [95, \infty)$.
+\end{theorem}
+
+The proof of Theorem~\ref{thm:main} is completely self-contained and machine-checked: $22$ explicit rational witnesses and finite interval-cover certificates are verified inside the Lean~4.19.0 kernel without external libraries. Two of these certificates achieve sufficient excess to cover an adjacent dimension via the following elementary monotonicity property.
+
+\begin{lemma}[Chaining]\label{lem:chain}
+If $\mathbf{v} \in \Z_{>0}^n$ and $\mathbf{s} \in (\R/\Z)^n$ satisfy $\gamma(\mathbf{v}; \mathbf{s}) \le \delta < \frac{1}{m+1}$ for some integer $m \ge n$, then sLRC fails for every $k \in \{n, n+1, \dots, m\}$.
+\end{lemma}
+\begin{proof}
+Appending $k - n$ arbitrary distinct positive integers not in $\mathbf{v}$ with arbitrary shifts can only decrease $\min_{1 \le i \le k} \norm{s_i + v_i t}$ pointwise in $t$, hence yields a $k$-runner configuration with maximum loneliness at most $\delta < \frac{1}{m+1} \le \frac{1}{k+1}$.
+\end{proof}
+
+\section{Pairwise Disjointness and Smooth Velocity Sets}
+
+For a fixed target radius $\delta > 0$, runner $i$ covers the subset
+\[
+C_i(\delta) := \{t \in \R/\Z : \norm{s_i + v_i t} \le \delta\},
+\]
+a union of $v_i$ closed intervals of length $2\delta/v_i$ whose total Lebesgue measure is $2\delta$. Covering the entire circle $\R/\Z$ with $n$ runners at radius $\delta < \frac{1}{n+1}$ requires the union $\bigcup_{i=1}^n C_i(\delta)$ to waste as little overlap as possible, since $\sum_{i=1}^n \mu(C_i(\delta)) = 2n\delta < \frac{2n}{n+1} < 2$.
+
+A fundamental obstruction to minimizing overlap is whether two individual runners can be made completely disjoint.
+
+\begin{proposition}[Pairwise Disjointness Criterion]\label{prop:disjoint}
+Let $v_i, v_j \in \Z_{>0}$ and $\delta > 0$. There exist shifts $s_i, s_j \in \R/\Z$ such that $C_i(\delta) \cap C_j(\delta) = \emptyset$ if and only if
+\begin{equation}\label{eq:disjoint}
+\frac{v_i + v_j}{\gcd(v_i, v_j)} < \frac{1}{2\delta}.
+\end{equation}
+\end{proposition}
+\begin{proof}
+A time $t \in \R$ lies in $C_i(\delta) \cap C_j(\delta)$ if and only if there exist $k_i, k_j \in \Z$ and $u_i, u_j \in [-\delta, \delta]$ with $s_i + v_i t = k_i + u_i$ and $s_j + v_j t = k_j + u_j$. Eliminating $t$ gives the equivalent condition
+\[
+(v_j s_i - v_i s_j) - (v_j k_i - v_i k_j) = v_j u_i - v_i u_j.
+\]
+Let $g = \gcd(v_i, v_j)$. As $(k_i, k_j)$ ranges over $\Z^2$, $v_j k_i - v_i k_j$ sweeps out the lattice $g\Z$. As $(u_i, u_j)$ ranges over $[-\delta, \delta]^2$, $v_j u_i - v_i u_j$ sweeps out the closed interval $[-(v_i + v_j)\delta, (v_i + v_j)\delta]$ of length $2(v_i + v_j)\delta$. Hence some choice of $v_j s_i - v_i s_j \in \R$ avoids $g\Z + [-(v_i + v_j)\delta, (v_i + v_j)\delta]$ if and only if $2(v_i + v_j)\delta < g$, which rearranges to~\eqref{eq:disjoint}.
+\end{proof}
+
+Proposition~\ref{prop:disjoint} explains why the consecutive velocity vector $(1, 2, \dots, n)$ becomes inefficient as $n$ grows: any large prime $p \in (n/2, n]$ is coprime to every other speed in $\{1, \dots, n\}$, so $(p + v_j)/\gcd(p, v_j) = p + v_j > \frac{1}{2\delta}$ for almost all $v_j$, forcing unavoidable collisions. Replacing $(1, \dots, n)$ with the first $n$ \emph{$p_{\max}$-smooth} integers (positive integers whose prime factors are at most $p_{\max}$, for $p_{\max} \in \{5, 7, 11\}$) dramatically increases pairwise $\gcd(v_i, v_j)$ while keeping $\max_i v_i$ modest. In our experiments, consecutive speeds succeeded at $n \in \{18, 19, 21\}$, $5$-smooth speeds succeeded at $n = 20$, $7$-smooth speeds carried the chain from $n = 22$ through $n = 38$, and $11$-smooth speeds broke through $n = 39, 40, 41$.
+
+\section{Hybrid Optimization and Exact Polishing}
+
+Given a candidate velocity vector $\mathbf{v}$ and target radius $\delta = 1/M$ (with $M > n + 1$), we search for shifts $\mathbf{s} \in [0, 1)^n$ covering $\R/\Z$ in three stages executed on a single Tesla~T4 GPU.
+
+\subsection{Stage 1: GPU WalkSAT Folded-Boxcar Global $1$-Opt}
+Discretize $[0, 1)$ into $G \in \{16384, 32768\}$ uniform sample times $t_g = (g + \tfrac{1}{2})/G$. When updating runner $i$ with all other runners fixed, let $U_i \subseteq \{0, \dots, G-1\}$ be the set of grid points not currently covered by any runner $j \neq i$, each carrying a dynamic WalkSAT weight $w_g \ge 1$. A grid point $t_g$ is covered by runner $i$ iff $\norm{s_i + v_i t_g} \le \delta$, i.e., iff $s_i$ lies within distance $\delta$ (modulo $1$) of $(-v_i t_g) \bmod 1$.
+
+Accumulating the weights $w_g$ ($g \in U_i$) into $B \in \{2048, 4096\}$ circular histogram bins on $[0, 1)$ and taking a circular sliding-window sum of half-width $\lfloor \delta B \rfloor$ via prefix sums evaluates all $B$ candidate shifts globally in $O(G + B)$ time. We run $K = 256$ parallel trajectories on GPU, seeding half from previously certified lower-$n$ solutions (warm-start cycling) and half randomly, interleaved with WalkSAT weight updates on persistently uncovered points and occasional $3$-runner ruin-and-recreate moves.
+
+\subsection{Stage 2: Simultaneous Softmin-Hinge Refinement}
+Single-coordinate $1$-opt excels at teleporting runners across periodic phase basins but can jam when the last few gaps require coordinated motion of several runners simultaneously. Starting from the top Boxcar trajectories, we minimize the non-vanishing hinge objective
+\[
+\mathcal{L}(\mathbf{s}) := \frac{1}{G} \sum_{g=0}^{G-1} w_g \, \phi\!\left(\max\!\left(0,\, d_{\min}(t_g; \mathbf{s}) - \delta_{\mathrm{eff}}\right)\right),
+\qquad
+d_{\min}(t_g; \mathbf{s}) := \min_{1 \le i \le n} \norm{s_i + v_i t_g},
+\]
+with $\phi(u) = u^2$ in the first third of iterations and $\phi(u) = u^2 + u^4/\delta^2$ thereafter, using the smooth subgradient weighted by $\mathrm{softmax}_i(-(d_i - d_{\min})/\tau)$ with annealed temperature $\tau$. Unlike product-of-sigmoids losses, the gradient of $\mathcal{L}$ never vanishes inside wide gaps ($d_{\min} \gg \delta$) and exerts zero spurious force on already-covered points.
+
+\subsection{Stage 3: Exact Peak Detection and Exact-SLP Polishing}
+For a candidate $\mathbf{s}$, the function $f(t) = \min_i \norm{s_i + v_i t}$ is piecewise linear with slopes $\pm v_i$, so its global maximum occurs exclusively at two-runner equioscillation points where $s_i + v_i t \equiv \pm(s_j + v_j t) \pmod 1$. Computing all local maxima analytically in closed form gives the exact value $\gamma(\mathbf{v}; \mathbf{s})$ to machine precision. We then apply trust-region Sequential Linear Programming (Exact-SLP): at each step we solve a linear program (via SciPy/HiGHS) to minimize the maximum of the linearized heights of the top active peaks simultaneously, with backtracking on the exact peak value. Finally, we snap $\mathbf{s}$ to low-denominator rationals and verify the exact interval cover in $\Q$.
+
+\section{Exact Certificates and Lean 4.19.0 Verification}
+
+To prove $\gamma(\mathbf{v}; \mathbf{s}) \le \delta < \frac{1}{m+1}$ without floating-point assumptions, it suffices to exhibit a finite sequence of $L$ triples $(i_r, k_r, [a_r, b_r])$ with $i_r \in \{1, \dots, n\}$, $k_r \in \Z$, and $a_r, b_r \in \Q$ such that:
+\begin{enumerate}
+    \item $a_1 \le 0$, $b_L \ge 1$, and $a_{r+1} \le b_r$ for every $1 \le r < L$ (the closed intervals cover $[0, 1]$);
+    \item for each $r$, both endpoints satisfy $|s_{i_r} + v_{i_r} a_r - k_r| \le \delta$ and $|s_{i_r} + v_{i_r} b_r - k_r| \le \delta$.
+\end{enumerate}
+Because $t \mapsto s_{i_r} + v_{i_r} t - k_r$ is affine, condition~(2) implies $\norm{s_{i_r} + v_{i_r} t} \le \delta$ for every $t \in [a_r, b_r]$ (both rational and real), and condition~(1) then yields $\min_{1 \le i \le n} \norm{s_i + v_i t} \le \delta$ for all $t \in [0, 1]$.
+
+We formalized this exact checker and its soundness theorem \texttt{SLRC.cert\_sound\_all\_rat} in standalone Lean~4.19.0 (\texttt{lean/SLRC\_Verified.lean}) using only the core Lean standard library (no Mathlib). Every rational inequality is cleared to integer arithmetic and discharged by kernel reduction (\texttt{decide}) rather than \texttt{native\_decide}. Running \texttt{lean lean/SLRC\_Verified.lean} exits with status~$0$, and \texttt{\#print axioms} confirms that all certificate validity theorems depend on zero axioms while the soundness theorem depends only on \texttt{[propext, Quot.sound]}.
+
+Table~\ref{tab:certs} summarizes the $22$ verified certificates establishing Theorem~\ref{thm:main}. All exact rational shifts, search and verification code, and the Lean~4.19.0 proof file are publicly available at \url{https://github.com/P-Srikanthan/slrc-counterexamples}.
+
+\begin{table}[t]
+\centering
+\caption{Summary of the $22$ Lean~4.19.0 pure-kernel verified certificates disproving sLRC for all $n \in [18, 41]$. Entries at $n=22$ and $n=25$ cover $n=23$ and $n=26$ respectively by Lemma~\ref{lem:chain}.}
+\label{tab:certs}
+\small
+\begin{tabular}{r c c r r r r}
+\toprule
+$n$ & Covers & Speed family & $\max_i v_i$ & Certified $\delta$ & $1/\delta$ & Intervals \\
+\midrule
+18 & $[18]$     & consecutive & 18 & $13/250$                 & 19.2308 &  85 \\
+19 & $[19]$     & consecutive & 19 & $49/1000$                & 20.4082 &  95 \\
+20 & $[20]$     & $5$-smooth  & 36 & $47/1000$                & 21.2766 & 129 \\
+21 & $[21]$     & consecutive & 21 & $29/639$                 & 22.0345 & 114 \\
+22 & $[22, 23]$ & $7$-smooth  & 30 & $26/625$                 & 24.0385 & 155 \\
+24 & $[24]$     & $7$-smooth  & 35 & $79/2000$                & 25.3165 & 169 \\
+25 & $[25, 26]$ & $7$-smooth  & 36 & $37/1000$                & 27.0270 & 182 \\
+27 & $[27]$     & $7$-smooth  & 42 & $71/2000$                & 28.1690 & 206 \\
+28 & $[28]$     & $7$-smooth  & 45 & $17/500$                 & 29.4118 & 235 \\
+29 & $[29]$     & $7$-smooth  & 48 & $33/1000$                & 30.3030 & 242 \\
+30 & $[30]$     & $7$-smooth  & 60 & $4/125$                  & 31.2500 & 288 \\
+31 & $[31]$     & $7$-smooth  & 50 & $39/1250$                & 32.0513 & 279 \\
+32 & $[32]$     & $7$-smooth  & 54 & $3/100$                  & 33.3333 & 303 \\
+33 & $[33]$     & $7$-smooth  & 56 & $73/2500$                & 34.2466 & 352 \\
+34 & $[34]$     & $7$-smooth  & 60 & $57/2000$                & 35.0877 & 370 \\
+35 & $[35]$     & $7$-smooth  & 63 & $11/400$                 & 36.3636 & 388 \\
+36 & $[36]$     & $7$-smooth  & 64 & $27/1000$                & 37.0370 & 402 \\
+37 & $[37]$     & $7$-smooth  & 70 & $78529725/2996830208$    & 38.1617 & 430 \\
+38 & $[38]$     & $7$-smooth  & 72 & $16/625$                 & 39.0625 & 468 \\
+39 & $[39]$     & $11$-smooth & 60 & $10/407$                 & 40.7000 & 433 \\
+40 & $[40]$     & $11$-smooth & 63 & $121/5000$               & 41.3223 & 449 \\
+41 & $[41]$     & $11$-smooth & 64 & $119/5000$               & 42.0168 & 486 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Scaling, Complexity, and Saturation at $n = 42$}
+
+Two coupled effects govern the scaling of our hybrid search as $n$ increases:
+\begin{enumerate}
+    \item \emph{Combinatorial growth of the cover.} The number of closed intervals required to cover $[0, 1]$ grows steadily with $n$ and with the speed magnitudes, rising from $85$ intervals at $n = 18$ ($\max_i v_i = 18$) to $486$ intervals at $n = 41$ ($\max_i v_i = 64$). Correspondingly, the piecewise-linear landscape $f(t) = \min_i \norm{s_i + v_i t}$ develops more active equioscillation peaks, tightening the $n$-dimensional packing problem on $(\R/\Z)^n$.
+    \item \emph{Smoothness versus maximum-speed tradeoff.} By Proposition~\ref{prop:disjoint}, restricting to $p_{\max}$-smooth velocities boosts pairwise $\gcd(v_i, v_j)$, but the $n$-th $p_{\max}$-smooth integer grows superlinearly in $n$. Thus $7$-smooth speeds carry the chain from $n = 22$ ($\max_i v_i = 30$) through $n = 38$ ($\max_i v_i = 72$), after which switching to $11$-smooth speeds resets $\max_i v_i$ down to $60$ at $n = 39$ and yields fresh margin. However, introducing the next prime ($p_{\max} = 13$) at $n = 42$ lowers $\max_i v_i$ to $56$ at the cost of weaker divisor sharing, reaching only $1/\gamma \approx 41.59$.
+\end{enumerate}
+
+Table~\ref{tab:saturation} documents the resulting saturation profile along the $11$-smooth family across $n = 39, \dots, 43$, showing the exact point ($n = 42$) where our unstructured optimization falls short of the threshold $n + 1$.
+
+\begin{table}[h]
+\centering
+\caption{Observed scaling and saturation of the hybrid solver on $11$-smooth velocity sets across $n = 39, \dots, 43$. Margins $1/\gamma - (n+1)$ decay by roughly $0.35$ per step, crossing zero between $n = 41$ and $n = 42$.}
+\label{tab:saturation}
+\small
+\begin{tabular}{r c r r r l}
+\toprule
+$n$ & Speed family & $\max_i v_i$ & Best $1/\gamma$ & Margin $1/\gamma - (n+1)$ & Outcome \\
+\midrule
+39 & $11$-smooth & 60 & 40.700 & $+0.700$ & Certified (Lean~4.19.0) \\
+40 & $11$-smooth & 63 & 41.386 & $+0.386$ & Certified (Lean~4.19.0) \\
+41 & $11$-smooth & 64 & 42.017 & $+0.017$ & Certified (Lean~4.19.0) \\
+42 & $11$-smooth & 66 & 42.754 & $-0.246$ & Saturated (just below $43$) \\
+43 & $11$-smooth & 70 & 43.220 & $-0.780$ & Saturated (below $44$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Thus $n \in [42, 94]$ remains open. Closing the remaining $53$ dimensions will likely require structured algebraic constructions (such as lower-period local uniform rules in the spirit of~\cite{Poliakova2026}) rather than unstructured smooth-speed optimization.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}
