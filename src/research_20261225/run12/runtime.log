@@ -1,0 +1,4 @@
+/bin/bash: line 3: lean: command not found
+torch None
+numpy ModuleSpec(name='numpy', loader=<_frozen_importlib_external.SourceFileLoader object at 0x7f084850d1f0>, origin='/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/__init__.py', submodule_search_locations=['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy'])
+scipy ModuleSpec(name='scipy', loader=<_frozen_importlib_external.SourceFileLoader object at 0x7f084850cfe0>, origin='/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy/__init__.py', submodule_search_locations=['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy'])

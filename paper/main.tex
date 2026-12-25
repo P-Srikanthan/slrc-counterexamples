@@ -30,7 +30,7 @@ Making the Shifted Lonely Runner Less Lonely for $18 \le n \le 41$}
   \and Prahalad Srikanthan\textsuperscript{*}
   \and Abhishek Sekar\textsuperscript{*}}
 
-\date{December 24, 2026}
+\date{December 24, 2026\\ \small Computational addendum: December 25, 2026}
 
 \begin{document}
 \maketitle
@@ -43,7 +43,7 @@ Making the Shifted Lonely Runner Less Lonely for $18 \le n \le 41$}
 \endgroup
 
 \begin{abstract}
-We construct explicit rational counterexamples to the Shifted Lonely Runner Conjecture (sLRC) for every integer $n \in \{18, 19, \dots, 41\}$, narrowing the remaining open range from $[18, 94]$ to $[42, 94]$. The construction combines a pairwise-disjointness criterion motivating $p$-smooth velocity sets with a GPU-accelerated hybrid search (WalkSAT folded-boxcar global $1$-opt coupled with simultaneous softmin-hinge refinement) and exact sequential linear programming. Each of the $22$ resulting interval-cover certificates (covering all $24$ consecutive dimensions $18 \le n \le 41$) is formally verified inside the pure Lean~4.19.0 kernel with zero Mathlib dependencies, zero \texttt{sorry}, and zero extra axioms.
+In the original construction, we produce explicit rational counterexamples to the Shifted Lonely Runner Conjecture (sLRC) for every integer $n \in \{18, 19, \dots, 41\}$, narrowing the remaining open range from $[18, 94]$ to $[42, 94]$. The construction combines a pairwise-disjointness criterion motivating $p$-smooth velocity sets with a GPU-accelerated hybrid search (WalkSAT folded-boxcar global $1$-opt coupled with simultaneous softmin-hinge refinement) and exact sequential linear programming. Each of the $22$ resulting interval-cover certificates (covering all $24$ consecutive dimensions $18 \le n \le 41$) is formally verified inside the pure Lean~4.19.0 kernel with zero Mathlib dependencies, zero \texttt{sorry}, and zero extra axioms. A computational addendum supplies independently checked exact rational witnesses for $n=63,64,65,66$ and re-verifies externally reported certificates for $n\in[43,57]\cup\{65,67\}\cup[79,84]$. These are additional to the original repository, not claims of first discovery in these dimensions. The combined inventory covers $50$ of the original $77$ gap dimensions; the additional witnesses are verified by exact rational and integer arithmetic, with Lean source generated but not kernel-checked in the extension environment.
 \end{abstract}
 
 \section{Introduction}
@@ -202,7 +202,74 @@ $n$ & Speed family & $\max_i v_i$ & Best $1/\gamma$ & Margin $1/\gamma - (n+1)$ 
 \end{tabular}
 \end{table}
 
-Thus $n \in [42, 94]$ remains open. Closing the remaining $53$ dimensions will likely require structured algebraic constructions (such as lower-period local uniform rules in the spirit of~\cite{Poliakova2026}) rather than unstructured smooth-speed optimization.
+At the end of the original search, the repository had no certificates for $n\in[42,94]$. This motivated structured algebraic constructions (such as lower-period local uniform rules in the spirit of~\cite{Poliakova2026}) rather than unstructured smooth-speed optimization. The following addendum records subsequent computational results; the saturation data above refer only to the original search.
+
+
+\clearpage
+\section{Computational Addendum: Additional Exact Counterexamples}
+\label{sec:addendum}
+
+We retain Theorem~\ref{thm:main} and its original Lean verification unchanged. A subsequent search of the target dimensions $43\le n\le94$ produced four direct rational witnesses not present in the original repository. Related public constructions already report counterexamples in these dimensions. Accordingly, the contribution here is the additional explicit witnesses and reproducible independent verification, not priority for disproving sLRC at these values of $n$.
+
+\begin{theorem}[Additional direct certificates]\label{thm:addendum}
+For each $n\in\{63,64,65,66\}$ there are $n$ distinct positive integer velocities and rational shifts with
+\[
+  \gamma(\mathbf v;\mathbf s)<\frac{1}{n+1}.
+\]
+\end{theorem}
+\begin{proof}
+The integer velocity and rational shift vectors are recorded in \path{data/certificates_63_to_66.json}. Table~\ref{tab:newcerts} gives their exact maximum loneliness $g$ and strict margin $1/(n+1)-g$. For each tuple, the original greedy rational interval-cover checker and an independently implemented sorted rational union and scaled-integer sweep all verify $\bigcup_i C_i(g)=[0,1]$. Each supplied rational maximizing time $t_*$ independently satisfies $\min_i\norm{s_i+v_it_*}=g$, giving equality $\gamma=g$. The interval-cover argument of Section~4 then gives the upper bound for every real time, and the positive rational margin gives the strict inequality. Each witness is direct in its stated dimension; none relies on chaining.
+\end{proof}
+
+\begin{table}[htbp]
+\centering
+\caption{Four direct search certificates new to the repository. All radii and margins are exact; intervals are counted by the original greedy checker.}
+\label{tab:newcerts}
+\small
+\begin{tabular}{rrrrr}
+\toprule
+$n$ & $\max_i v_i$ & $g=\gamma$ & $1/(n+1)-g$ & Intervals \\
+\midrule
+63 & 128 & $628221651/40625000000$ & $3271987/20312500000$ & 2237 \\
+64 & 130 & $1531456061/101000000000$ & $291071207/1313000000000$ & 2339 \\
+65 & 396 & $154522617/10250000000$ & $25753639/338250000000$ & 2381 \\
+66 & 134 & $201980203/13600000000$ & $67326399/911200000000$ & 2439 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Search extensions and numerical controls}
+The new searches supplement the original smooth-speed optimization with structured velocity replacements, active-gap-guided insertion, phase perturbations, and exact-SLP refinement. In particular, the $n=63$ and $64$ witnesses were obtained through structural seed refinement and gap-guided active-phase jitter, and the $n=65$ and $66$ witnesses through adaptive structural and extrapolation-based optimization. The search used structured families related to prior constructions, including the Callens and Ma predecessor work as documented in the archived checkpoints; these are not claimed to be independent discoveries of those families. The floating-point search and its rational snapping are candidate-generation steps only.
+
+A tighter $n=41$ control is also available in \path{data/certificate_n41_improved.json}. Its verified upper bound $14717349/620000000$ improves on the original certified radius $119/5000$, but does not establish a new dimension.
+
+For the additional exact checks, let $D$ be a common denominator of the normalized phases and the radius, $V=\operatorname{lcm}(v_1,\ldots,v_n)$, and $L=DV$. Multiplying each clipped arc endpoint by $L$ converts its coordinates to integers; sorting interval endpoints and sweeping their coverage counts checks the cover without rounding. This is separate from the original greedy interval-cover extraction. For equality at the threshold, even a full closed cover at $1/(n+1)$ does not yield a counterexample unless strictness is established.
+
+\subsection{Previously reported certificates and combined inventory}
+In addition to the four direct search witnesses, we independently rechecked 23 imported rational certificates in the following dimensions:
+\[
+ [43,57]\ \cup\ \{65,67\}\ \cup\ [79,84].
+\]
+They are stored separately in \path{data/certificates_external_20261225.json}, with source URLs, attribution, exact radii and maximizing times. The cases $43$--$54$ are attributed to \texttt{@aadrianvv}, $55$--$57$ to \texttt{@tomdif}, and $81,84$ to the Cinna Davis research collection~\cite{DavisCollection2026}. The cases $65,67,79,80,82,83$ are attributed to MV2, Munim, Inc. (CC BY 4.0), building on the Ma family, Poliakova's local rule and the Callens predecessor~\cite{MV2Collection2026}. These are literature/repository imports, not new discoveries by the authors. Dimension $65$ occurs in both datasets and is counted only once. For the sources and provenance of earlier results, see also the public source-check record~\cite{DavisSourceCheck2026}.
+
+The combined additional set of distinct verified dimensions is
+\[
+ S=[43,57]\cup[63,67]\cup[79,84],\qquad |S|=26.
+\]
+Together with the original $24$ dimensions, the repository now contains exact rational counterexamples covering $50$ of the original $77$ dimensions in $[18,94]$. Using the earlier results cited in the introduction, the combined verified failure range is
+\[
+ [5,41]\cup[43,57]\cup[63,67]\cup[79,84]\cup[95,\infty).
+\]
+The cases not certified in this combined inventory within $[18,94]$ are precisely
+\[
+ \{42\}\cup[58,62]\cup[68,78]\cup[85,94].
+\]
+The addendum did not target $42$, and absence of a certificate in this finite search is not an assertion of truth or a proof of global infeasibility in any outstanding dimension.
+
+\subsection{Reproducibility and verification status}
+The archived solver and validator checkpoints through iteration 12 record $3647$ deduplicated target certificate records (including $148$ strict passes and $3499$ rejections; these are records, not distinct dimensions). The last validator iteration rejected $63$ phase vectors at exact equality and $617$ with positive gaps. For example, an $n=62$ candidate had an uncovered open interval of exact width $1/62496000000000$ at $1/63$, so even that near miss is not a counterexample. The bounded frozen-runner, exact phase-mask, and finite neighborhood exclusions in the archive are only exclusions for their recorded inputs, not proofs over unrestricted velocities and shifts.
+
+The standalone extension checker is \texttt{src/verify\_extension.py}; it checks the primary witnesses and optionally replays all $148$ strict target records with \verb|--all-audit|. The archived search/validation code, checkpoints, and diagnostics are under \texttt{src/research\_20261225/}. The separate generated Lean file is \texttt{lean/SLRC\_Extended.lean}; it is not part of the original formally verified theorem. All $28$ generated certificate records, including their integer interval literals, were independently checked by \texttt{src/verify\_extension\_lean\_data.py}. The extension environment lacks Lean, so no kernel-verification or axiom-audit claim is made for this file. Exact rational and integer verification, rather than a floating-point objective or an unexecuted Lean theorem, is the evidence for the new results.
 
 \bibliographystyle{plain}
 \bibliography{references}

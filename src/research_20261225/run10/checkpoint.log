@@ -1,0 +1,41 @@
+SLRC_SOLVER_CHECKPOINT_20261225T1019IST_10.json 2362447 SLRC_SOLVER_CHECKPOINT_20261225T1019IST_10_CERTIFICATES.json 2
+{
+  "focused_requested_jobs": 38,
+  "focused_completed_jobs": 38,
+  "focused_stages": 76,
+  "focused_sample_zero_cost_stages": 74,
+  "focused_distinct_phase_menu_options_total": 2947394,
+  "focused_accepted_moves": 12452,
+  "focused_speed_swaps": 11994,
+  "tangent_requested_jobs": 34,
+  "tangent_completed_jobs": 34,
+  "tangent_status": {
+    "FORCED_CYCLE": 34
+  },
+  "tangent_attainment_points": 4723,
+  "tangent_forced_edges": 2234,
+  "tangent_cycle_escape_trials": 102,
+  "bottleneck_cycle_jobs": 9,
+  "bottleneck_cycle_escape_trials": 27,
+  "bottleneck_max_improvement": "127328200656930/14361908903",
+  "exact_polish_jobs": 4,
+  "exact_polish_unique_chains": 189,
+  "cells_requested_jobs": 27,
+  "cells_completed_jobs": 27,
+  "cells_status": {
+    "2": 10,
+    "1": 17
+  },
+  "cells_proposals": 0,
+  "all_trial_vectors": 285,
+  "exact_screen_distinct_phase_vectors": 285,
+  "exact_screen_distinct_phase_vectors_not_in_prior_validator_archive": 285,
+  "exact_threshold_closed_gap_distinct": 281,
+  "exact_equality_distinct_vectors": 4,
+  "open_target_strict_distinct": 0,
+  "unique_strict_records": 0,
+  "independently_verified_dimensions": 26,
+  "new_target_dimensions_pending": 0,
+  "best_bound_improvements": []
+}
+pending []

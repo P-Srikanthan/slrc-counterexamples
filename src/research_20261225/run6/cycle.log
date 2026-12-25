@@ -1,0 +1,53 @@
+jobs 52
+94 260138001 0.010948905190204802 {'chain_build_fail': 5, 'unique_chains': 23, 'bf_calls': 141, 'threshold_infeasible': 23, 'duplicate_chain': 7}
+94 260138000 0.010948905190204802 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 145, 'threshold_infeasible': 25, 'duplicate_chain': 5}
+62 260138003 0.015873015873015872 {'chain_build_fail': 5, 'unique_chains': 22, 'bf_calls': 44, 'threshold_feasible': 18, 'threshold_infeasible': 4, 'duplicate_chain': 8}
+62 260138002 0.015873015873015872 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 50, 'threshold_feasible': 20, 'threshold_infeasible': 5, 'duplicate_chain': 5}
+59 260138004 0.016666666666666666 {'chain_build_fail': 5, 'unique_chains': 23, 'bf_calls': 46, 'threshold_feasible': 15, 'threshold_infeasible': 8, 'duplicate_chain': 7}
+59 260138005 0.016666666666666666 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 50, 'threshold_feasible': 8, 'threshold_infeasible': 17, 'duplicate_chain': 5}
+58 260138008 0.017182239121833056 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 143, 'threshold_infeasible': 24, 'duplicate_chain': 6}
+58 260138009 0.017182239121833056 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 143, 'threshold_infeasible': 24, 'duplicate_chain': 6}
+60 260138010 0.016666666697159875 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 143, 'threshold_infeasible': 24, 'duplicate_chain': 6}
+60 260138011 0.016666666697159875 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 119, 'threshold_infeasible': 24, 'duplicate_chain': 6}
+61 260138006 0.016129032258064516 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 48, 'threshold_feasible': 16, 'threshold_infeasible': 8, 'duplicate_chain': 6}
+68 260138012 0.014563106808416292 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 143, 'threshold_infeasible': 24, 'duplicate_chain': 6}
+68 260138013 0.014563106808416292 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 145, 'threshold_infeasible': 25, 'duplicate_chain': 5}
+61 260138007 0.016129032258064516 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 48, 'threshold_feasible': 16, 'threshold_infeasible': 8, 'duplicate_chain': 6}
+69 260138015 0.014563106843419058 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 145, 'threshold_infeasible': 25, 'duplicate_chain': 5}
+70 260138016 0.014285714304759821 {'chain_build_fail': 5, 'unique_chains': 23, 'bf_calls': 141, 'threshold_infeasible': 23, 'duplicate_chain': 7}
+71 260138018 0.013888888888888888 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 48, 'threshold_feasible': 16, 'threshold_infeasible': 8, 'duplicate_chain': 6}
+71 260138019 0.013888888888888888 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 50, 'threshold_feasible': 17, 'threshold_infeasible': 8, 'duplicate_chain': 5}
+72 260138021 0.014018691602748544 {'chain_build_fail': 5, 'unique_chains': 22, 'bf_calls': 115, 'threshold_infeasible': 22, 'duplicate_chain': 8}
+72 260138020 0.014018691594765317 {'unique_chains': 25, 'bf_calls': 193, 'threshold_infeasible': 25, 'duplicate_chain': 10}
+69 260138014 0.014285714285714285 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 50, 'threshold_feasible': 17, 'threshold_infeasible': 8, 'duplicate_chain': 5}
+73 260138022 0.014018691695558486 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 143, 'threshold_infeasible': 24, 'duplicate_chain': 6}
+73 260138023 0.014018691695558486 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 119, 'threshold_infeasible': 24, 'duplicate_chain': 6}
+74 260138025 0.01376146797509346 {'chain_build_fail': 5, 'unique_chains': 23, 'bf_calls': 141, 'threshold_infeasible': 23, 'duplicate_chain': 7}
+74 260138024 0.01376146797509346 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 119, 'threshold_infeasible': 24, 'duplicate_chain': 6}
+70 260138017 0.014285714304759821 {'chain_build_fail': 5, 'unique_chains': 22, 'bf_calls': 139, 'threshold_infeasible': 22, 'duplicate_chain': 8}
+75 260138026 0.013761467904869706 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 145, 'threshold_infeasible': 25, 'duplicate_chain': 5}
+75 260138027 0.013761467904869706 {'chain_build_fail': 5, 'unique_chains': 21, 'bf_calls': 113, 'threshold_infeasible': 21, 'duplicate_chain': 9}
+76 260138028 0.013513513519193781 {'chain_build_fail': 5, 'unique_chains': 23, 'bf_calls': 117, 'threshold_infeasible': 23, 'duplicate_chain': 7}
+77 260138030 0.013332293879815962 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 145, 'threshold_infeasible': 25, 'duplicate_chain': 5}
+77 260138031 0.013332293879815962 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 145, 'threshold_infeasible': 25, 'duplicate_chain': 5}
+78 260138032 0.013274336424863907 {'chain_build_fail': 5, 'unique_chains': 23, 'bf_calls': 141, 'threshold_infeasible': 23, 'duplicate_chain': 7}
+85 260138035 0.011627906976744186 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 50, 'threshold_feasible': 12, 'threshold_infeasible': 13, 'duplicate_chain': 5}
+85 260138034 0.011627906976744186 {'chain_build_fail': 5, 'unique_chains': 22, 'bf_calls': 44, 'threshold_feasible': 11, 'threshold_infeasible': 11, 'duplicate_chain': 8}
+78 260138033 0.013274336424863907 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 145, 'threshold_infeasible': 25, 'duplicate_chain': 5}
+86 260138036 0.011494252873563218 {'chain_build_fail': 5, 'unique_chains': 26, 'bf_calls': 52, 'threshold_feasible': 13, 'threshold_infeasible': 13, 'duplicate_chain': 4}
+76 260138029 0.013513513519193781 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 145, 'threshold_infeasible': 25, 'duplicate_chain': 5}
+86 260138037 0.011494252873563218 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 50, 'threshold_feasible': 16, 'threshold_infeasible': 9, 'duplicate_chain': 5}
+87 260138038 0.011363636363636364 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 50, 'threshold_feasible': 12, 'threshold_infeasible': 13, 'duplicate_chain': 5}
+87 260138039 0.011363636363636364 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 50, 'threshold_feasible': 12, 'threshold_infeasible': 13, 'duplicate_chain': 5}
+88 260138041 0.011235955056179775 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 48, 'threshold_feasible': 12, 'threshold_infeasible': 12, 'duplicate_chain': 6}
+88 260138040 0.011235955056179775 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 50, 'threshold_feasible': 12, 'threshold_infeasible': 13, 'duplicate_chain': 5}
+89 260138042 0.01129789326402038 {'chain_build_fail': 5, 'unique_chains': 23, 'bf_calls': 141, 'threshold_infeasible': 23, 'duplicate_chain': 7}
+90 260138044 0.011278195490001867 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 145, 'threshold_infeasible': 25, 'duplicate_chain': 5}
+89 260138043 0.011450381705780454 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 143, 'threshold_infeasible': 24, 'duplicate_chain': 6}
+90 260138045 0.011278195490001867 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 145, 'threshold_infeasible': 25, 'duplicate_chain': 5}
+91 260138047 0.011278195533470304 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 119, 'threshold_infeasible': 24, 'duplicate_chain': 6}
+91 260138046 0.011235955089683022 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 145, 'threshold_infeasible': 25, 'duplicate_chain': 5}
+92 260138048 0.010956485639496045 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 143, 'threshold_infeasible': 24, 'duplicate_chain': 6}
+92 260138049 0.010956485639496045 {'chain_build_fail': 5, 'unique_chains': 24, 'bf_calls': 143, 'threshold_infeasible': 24, 'duplicate_chain': 6}
+93 260138050 0.010948905167012381 {'chain_build_fail': 5, 'unique_chains': 25, 'bf_calls': 145, 'threshold_infeasible': 25, 'duplicate_chain': 5}
+93 260138051 0.010948905129726854 {'unique_chains': 28, 'bf_calls': 247, 'threshold_infeasible': 28, 'duplicate_chain': 7}

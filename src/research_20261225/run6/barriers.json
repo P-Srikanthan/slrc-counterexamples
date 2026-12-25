@@ -1,0 +1,2854 @@
+[
+  {
+    "method": "cycle",
+    "n": 94,
+    "seed": 260138001,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 88,
+        "from_speed": 2,
+        "to_speed": 182,
+        "constant": "-1/182",
+        "radius_coefficient": "46/91"
+      },
+      {
+        "from_index": 88,
+        "to_index": 0,
+        "from_speed": 182,
+        "to_speed": 2,
+        "constant": "-1/182",
+        "radius_coefficient": "46/91"
+      }
+    ],
+    "negative_cycle_bound": "1/92",
+    "threshold": "1/95",
+    "bound_minus_threshold": "3/8740",
+    "chosen_chain_upper": "1745075399726077/159383552000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 94,
+    "seed": 260138000,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 88,
+        "to_index": 41,
+        "from_speed": 135,
+        "to_speed": 82,
+        "constant": "-11/5535",
+        "radius_coefficient": "217/11070"
+      },
+      {
+        "from_index": 0,
+        "to_index": 88,
+        "from_speed": 2,
+        "to_speed": 135,
+        "constant": "-1/270",
+        "radius_coefficient": "137/270"
+      },
+      {
+        "from_index": 22,
+        "to_index": 0,
+        "from_speed": 45,
+        "to_speed": 2,
+        "constant": "-1/90",
+        "radius_coefficient": "47/90"
+      },
+      {
+        "from_index": 41,
+        "to_index": 22,
+        "from_speed": 82,
+        "to_speed": 45,
+        "constant": "19/3690",
+        "radius_coefficient": "127/3690"
+      }
+    ],
+    "negative_cycle_bound": "129/11996",
+    "threshold": "1/95",
+    "bound_minus_threshold": "259/1139620",
+    "chosen_chain_upper": "1745075399726077/159383552000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 62,
+    "seed": 260138003,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 59,
+        "to_index": 2,
+        "from_speed": 122,
+        "to_speed": 4,
+        "constant": "-1/244",
+        "radius_coefficient": "63/244"
+      },
+      {
+        "from_index": 2,
+        "to_index": 59,
+        "from_speed": 4,
+        "to_speed": 122,
+        "constant": "-1/244",
+        "radius_coefficient": "63/244"
+      }
+    ],
+    "negative_cycle_bound": "1/63",
+    "threshold": "1/63",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/63",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 62,
+    "seed": 260138002,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 59,
+        "to_index": 2,
+        "from_speed": 122,
+        "to_speed": 4,
+        "constant": "-1/244",
+        "radius_coefficient": "63/244"
+      },
+      {
+        "from_index": 2,
+        "to_index": 59,
+        "from_speed": 4,
+        "to_speed": 122,
+        "constant": "-1/244",
+        "radius_coefficient": "63/244"
+      }
+    ],
+    "negative_cycle_bound": "1/63",
+    "threshold": "1/63",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/63",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 59,
+    "seed": 260138004,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 28,
+        "to_index": 30,
+        "from_speed": 58,
+        "to_speed": 62,
+        "constant": "-1/1798",
+        "radius_coefficient": "30/899"
+      },
+      {
+        "from_index": 30,
+        "to_index": 28,
+        "from_speed": 62,
+        "to_speed": 58,
+        "constant": "-1/1798",
+        "radius_coefficient": "30/899"
+      }
+    ],
+    "negative_cycle_bound": "1/60",
+    "threshold": "1/60",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/60",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 59,
+    "seed": 260138005,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 27,
+        "to_index": 29,
+        "from_speed": 58,
+        "to_speed": 62,
+        "constant": "-1/1798",
+        "radius_coefficient": "30/899"
+      },
+      {
+        "from_index": 29,
+        "to_index": 27,
+        "from_speed": 62,
+        "to_speed": 58,
+        "constant": "-1/1798",
+        "radius_coefficient": "30/899"
+      }
+    ],
+    "negative_cycle_bound": "1/60",
+    "threshold": "1/60",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/60",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 58,
+    "seed": 260138008,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 49,
+        "to_index": 37,
+        "from_speed": 108,
+        "to_speed": 6,
+        "constant": "1/12",
+        "radius_coefficient": "19/108"
+      },
+      {
+        "from_index": 21,
+        "to_index": 49,
+        "from_speed": 216,
+        "to_speed": 108,
+        "constant": "0",
+        "radius_coefficient": "1/72"
+      },
+      {
+        "from_index": 17,
+        "to_index": 21,
+        "from_speed": 60,
+        "to_speed": 216,
+        "constant": "-13/1080",
+        "radius_coefficient": "23/1080"
+      },
+      {
+        "from_index": 24,
+        "to_index": 17,
+        "from_speed": 68,
+        "to_speed": 60,
+        "constant": "7/1020",
+        "radius_coefficient": "8/255"
+      },
+      {
+        "from_index": 3,
+        "to_index": 24,
+        "from_speed": 22,
+        "to_speed": 68,
+        "constant": "-4/187",
+        "radius_coefficient": "45/748"
+      },
+      {
+        "from_index": 44,
+        "to_index": 3,
+        "from_speed": 28,
+        "to_speed": 22,
+        "constant": "3/154",
+        "radius_coefficient": "25/308"
+      },
+      {
+        "from_index": 31,
+        "to_index": 44,
+        "from_speed": 168,
+        "to_speed": 28,
+        "constant": "0",
+        "radius_coefficient": "1/24"
+      },
+      {
+        "from_index": 2,
+        "to_index": 31,
+        "from_speed": 45,
+        "to_speed": 168,
+        "constant": "-1/168",
+        "radius_coefficient": "71/2520"
+      },
+      {
+        "from_index": 5,
+        "to_index": 2,
+        "from_speed": 66,
+        "to_speed": 45,
+        "constant": "1/330",
+        "radius_coefficient": "37/990"
+      },
+      {
+        "from_index": 18,
+        "to_index": 5,
+        "from_speed": 48,
+        "to_speed": 66,
+        "constant": "-1/66",
+        "radius_coefficient": "19/528"
+      },
+      {
+        "from_index": 50,
+        "to_index": 18,
+        "from_speed": 80,
+        "to_speed": 48,
+        "constant": "1/80",
+        "radius_coefficient": "1/30"
+      },
+      {
+        "from_index": 37,
+        "to_index": 50,
+        "from_speed": 6,
+        "to_speed": 80,
+        "constant": "-1/12",
+        "radius_coefficient": "43/240"
+      }
+    ],
+    "negative_cycle_bound": "35789/2090928",
+    "threshold": "1/59",
+    "bound_minus_threshold": "20623/123364752",
+    "chosen_chain_upper": "10629961305954979/618659840000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 58,
+    "seed": 260138009,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 31,
+        "to_index": 44,
+        "from_speed": 168,
+        "to_speed": 28,
+        "constant": "0",
+        "radius_coefficient": "1/24"
+      },
+      {
+        "from_index": 11,
+        "to_index": 31,
+        "from_speed": 24,
+        "to_speed": 168,
+        "constant": "-1/28",
+        "radius_coefficient": "1/21"
+      },
+      {
+        "from_index": 23,
+        "to_index": 11,
+        "from_speed": 7,
+        "to_speed": 24,
+        "constant": "-1/84",
+        "radius_coefficient": "31/168"
+      },
+      {
+        "from_index": 46,
+        "to_index": 23,
+        "from_speed": 132,
+        "to_speed": 7,
+        "constant": "19/462",
+        "radius_coefficient": "139/924"
+      },
+      {
+        "from_index": 17,
+        "to_index": 46,
+        "from_speed": 60,
+        "to_speed": 132,
+        "constant": "-1/110",
+        "radius_coefficient": "4/165"
+      },
+      {
+        "from_index": 24,
+        "to_index": 17,
+        "from_speed": 68,
+        "to_speed": 60,
+        "constant": "7/1020",
+        "radius_coefficient": "8/255"
+      },
+      {
+        "from_index": 3,
+        "to_index": 24,
+        "from_speed": 22,
+        "to_speed": 68,
+        "constant": "-4/187",
+        "radius_coefficient": "45/748"
+      },
+      {
+        "from_index": 44,
+        "to_index": 3,
+        "from_speed": 28,
+        "to_speed": 22,
+        "constant": "3/154",
+        "radius_coefficient": "25/308"
+      }
+    ],
+    "negative_cycle_bound": "835/48788",
+    "threshold": "1/59",
+    "bound_minus_threshold": "477/2878492",
+    "chosen_chain_upper": "10629961305954979/618659840000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 60,
+    "seed": 260138010,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 7,
+        "to_index": 51,
+        "from_speed": 14,
+        "to_speed": 106,
+        "constant": "-1/742",
+        "radius_coefficient": "30/371"
+      },
+      {
+        "from_index": 51,
+        "to_index": 7,
+        "from_speed": 106,
+        "to_speed": 14,
+        "constant": "-1/742",
+        "radius_coefficient": "30/371"
+      }
+    ],
+    "negative_cycle_bound": "1/60",
+    "threshold": "1/61",
+    "bound_minus_threshold": "1/3660",
+    "chosen_chain_upper": "266513067154277/15990784000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 60,
+    "seed": 260138011,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 51,
+        "to_index": 7,
+        "from_speed": 106,
+        "to_speed": 14,
+        "constant": "-1/742",
+        "radius_coefficient": "30/371"
+      },
+      {
+        "from_index": 7,
+        "to_index": 51,
+        "from_speed": 14,
+        "to_speed": 106,
+        "constant": "-1/742",
+        "radius_coefficient": "30/371"
+      }
+    ],
+    "negative_cycle_bound": "1/60",
+    "threshold": "1/61",
+    "bound_minus_threshold": "1/3660",
+    "chosen_chain_upper": "266513067154277/15990784000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 61,
+    "seed": 260138006,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 53,
+        "to_index": 13,
+        "from_speed": 2,
+        "to_speed": 122,
+        "constant": "-1/2",
+        "radius_coefficient": "31/61"
+      },
+      {
+        "from_index": 13,
+        "to_index": 53,
+        "from_speed": 122,
+        "to_speed": 2,
+        "constant": "59/122",
+        "radius_coefficient": "31/61"
+      }
+    ],
+    "negative_cycle_bound": "1/62",
+    "threshold": "1/62",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/62",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 68,
+    "seed": 260138012,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 38,
+        "to_index": 67,
+        "from_speed": 78,
+        "to_speed": 128,
+        "constant": "-1/4992",
+        "radius_coefficient": "103/4992"
+      },
+      {
+        "from_index": 67,
+        "to_index": 38,
+        "from_speed": 128,
+        "to_speed": 78,
+        "constant": "-1/2496",
+        "radius_coefficient": "103/4992"
+      }
+    ],
+    "negative_cycle_bound": "3/206",
+    "threshold": "1/69",
+    "bound_minus_threshold": "1/14214",
+    "chosen_chain_upper": "42146647025887703/2894069760000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 68,
+    "seed": 260138013,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 37,
+        "to_index": 63,
+        "from_speed": 78,
+        "to_speed": 128,
+        "constant": "-1/4992",
+        "radius_coefficient": "103/4992"
+      },
+      {
+        "from_index": 63,
+        "to_index": 37,
+        "from_speed": 128,
+        "to_speed": 78,
+        "constant": "-1/2496",
+        "radius_coefficient": "103/4992"
+      }
+    ],
+    "negative_cycle_bound": "3/206",
+    "threshold": "1/69",
+    "bound_minus_threshold": "1/14214",
+    "chosen_chain_upper": "42146647025887703/2894069760000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 61,
+    "seed": 260138007,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 16,
+        "to_index": 57,
+        "from_speed": 122,
+        "to_speed": 2,
+        "constant": "59/122",
+        "radius_coefficient": "31/61"
+      },
+      {
+        "from_index": 57,
+        "to_index": 16,
+        "from_speed": 2,
+        "to_speed": 122,
+        "constant": "-1/2",
+        "radius_coefficient": "31/61"
+      }
+    ],
+    "negative_cycle_bound": "1/62",
+    "threshold": "1/62",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/62",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 69,
+    "seed": 260138015,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 66,
+        "from_speed": 2,
+        "to_speed": 138,
+        "constant": "-1/138",
+        "radius_coefficient": "35/69"
+      },
+      {
+        "from_index": 64,
+        "to_index": 0,
+        "from_speed": 134,
+        "to_speed": 2,
+        "constant": "-1/134",
+        "radius_coefficient": "34/67"
+      },
+      {
+        "from_index": 2,
+        "to_index": 64,
+        "from_speed": 4,
+        "to_speed": 134,
+        "constant": "-1/268",
+        "radius_coefficient": "69/268"
+      },
+      {
+        "from_index": 66,
+        "to_index": 2,
+        "from_speed": 138,
+        "to_speed": 4,
+        "constant": "-1/276",
+        "radius_coefficient": "71/276"
+      }
+    ],
+    "negative_cycle_bound": "204/14141",
+    "threshold": "1/70",
+    "bound_minus_threshold": "139/989870",
+    "chosen_chain_upper": "855149362000919/58720256000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 70,
+    "seed": 260138016,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 46,
+        "to_index": 24,
+        "from_speed": 94,
+        "to_speed": 50,
+        "constant": "-1/2350",
+        "radius_coefficient": "36/1175"
+      },
+      {
+        "from_index": 18,
+        "to_index": 46,
+        "from_speed": 38,
+        "to_speed": 94,
+        "constant": "-1/1786",
+        "radius_coefficient": "33/893"
+      },
+      {
+        "from_index": 52,
+        "to_index": 18,
+        "from_speed": 108,
+        "to_speed": 38,
+        "constant": "-1/2052",
+        "radius_coefficient": "73/2052"
+      },
+      {
+        "from_index": 13,
+        "to_index": 52,
+        "from_speed": 26,
+        "to_speed": 108,
+        "constant": "-1/1404",
+        "radius_coefficient": "67/1404"
+      },
+      {
+        "from_index": 4,
+        "to_index": 13,
+        "from_speed": 9,
+        "to_speed": 26,
+        "constant": "-10/117",
+        "radius_coefficient": "35/234"
+      },
+      {
+        "from_index": 67,
+        "to_index": 4,
+        "from_speed": 140,
+        "to_speed": 9,
+        "constant": "103/1260",
+        "radius_coefficient": "149/1260"
+      },
+      {
+        "from_index": 0,
+        "to_index": 67,
+        "from_speed": 2,
+        "to_speed": 140,
+        "constant": "-1/140",
+        "radius_coefficient": "71/140"
+      },
+      {
+        "from_index": 66,
+        "to_index": 0,
+        "from_speed": 138,
+        "to_speed": 2,
+        "constant": "-1/138",
+        "radius_coefficient": "35/69"
+      },
+      {
+        "from_index": 69,
+        "to_index": 66,
+        "from_speed": 134,
+        "to_speed": 138,
+        "constant": "-1/4623",
+        "radius_coefficient": "68/4623"
+      },
+      {
+        "from_index": 6,
+        "to_index": 69,
+        "from_speed": 12,
+        "to_speed": 134,
+        "constant": "-35/804",
+        "radius_coefficient": "73/804"
+      },
+      {
+        "from_index": 59,
+        "to_index": 6,
+        "from_speed": 122,
+        "to_speed": 12,
+        "constant": "5/122",
+        "radius_coefficient": "67/732"
+      },
+      {
+        "from_index": 7,
+        "to_index": 59,
+        "from_speed": 14,
+        "to_speed": 122,
+        "constant": "-1/854",
+        "radius_coefficient": "34/427"
+      },
+      {
+        "from_index": 62,
+        "to_index": 7,
+        "from_speed": 128,
+        "to_speed": 14,
+        "constant": "-1/896",
+        "radius_coefficient": "71/896"
+      },
+      {
+        "from_index": 40,
+        "to_index": 62,
+        "from_speed": 82,
+        "to_speed": 128,
+        "constant": "-1/5248",
+        "radius_coefficient": "105/5248"
+      },
+      {
+        "from_index": 24,
+        "to_index": 40,
+        "from_speed": 50,
+        "to_speed": 82,
+        "constant": "-1/2050",
+        "radius_coefficient": "33/1025"
+      }
+    ],
+    "negative_cycle_bound": "352164863208088/24911269458722629",
+    "threshold": "1/71",
+    "bound_minus_threshold": "92435829051619/1768700131569306659",
+    "chosen_chain_upper": "10635556585607763/744488960000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 71,
+    "seed": 260138018,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 68,
+        "to_index": 0,
+        "from_speed": 142,
+        "to_speed": 2,
+        "constant": "-1/142",
+        "radius_coefficient": "36/71"
+      },
+      {
+        "from_index": 0,
+        "to_index": 68,
+        "from_speed": 2,
+        "to_speed": 142,
+        "constant": "-1/142",
+        "radius_coefficient": "36/71"
+      }
+    ],
+    "negative_cycle_bound": "1/72",
+    "threshold": "1/72",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/72",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 71,
+    "seed": 260138019,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 16,
+        "to_index": 53,
+        "from_speed": 34,
+        "to_speed": 110,
+        "constant": "-1/1870",
+        "radius_coefficient": "36/935"
+      },
+      {
+        "from_index": 53,
+        "to_index": 16,
+        "from_speed": 110,
+        "to_speed": 34,
+        "constant": "-1/1870",
+        "radius_coefficient": "36/935"
+      }
+    ],
+    "negative_cycle_bound": "1/72",
+    "threshold": "1/72",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/72",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 72,
+    "seed": 260138021,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 65,
+        "to_index": 0,
+        "from_speed": 142,
+        "to_speed": 2,
+        "constant": "-1/142",
+        "radius_coefficient": "36/71"
+      },
+      {
+        "from_index": 0,
+        "to_index": 65,
+        "from_speed": 2,
+        "to_speed": 142,
+        "constant": "-1/142",
+        "radius_coefficient": "36/71"
+      }
+    ],
+    "negative_cycle_bound": "1/72",
+    "threshold": "1/73",
+    "bound_minus_threshold": "1/5256",
+    "chosen_chain_upper": "42923017612847479/3061841920000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 72,
+    "seed": 260138020,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 67,
+        "to_index": 59,
+        "from_speed": 18,
+        "to_speed": 122,
+        "constant": "4/549",
+        "radius_coefficient": "35/549"
+      },
+      {
+        "from_index": 9,
+        "to_index": 67,
+        "from_speed": 140,
+        "to_speed": 18,
+        "constant": "-1/126",
+        "radius_coefficient": "79/1260"
+      },
+      {
+        "from_index": 0,
+        "to_index": 9,
+        "from_speed": 2,
+        "to_speed": 140,
+        "constant": "0",
+        "radius_coefficient": "71/140"
+      },
+      {
+        "from_index": 65,
+        "to_index": 0,
+        "from_speed": 142,
+        "to_speed": 2,
+        "constant": "-1/71",
+        "radius_coefficient": "36/71"
+      },
+      {
+        "from_index": 59,
+        "to_index": 65,
+        "from_speed": 122,
+        "to_speed": 142,
+        "constant": "-6/4331",
+        "radius_coefficient": "66/4331"
+      }
+    ],
+    "negative_cycle_bound": "43985/3153839",
+    "threshold": "1/73",
+    "bound_minus_threshold": "57066/230230247",
+    "chosen_chain_upper": "429230175884041/30618419200000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 69,
+    "seed": 260138014,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 55,
+        "to_index": 8,
+        "from_speed": 122,
+        "to_speed": 18,
+        "constant": "-1/1098",
+        "radius_coefficient": "35/549"
+      },
+      {
+        "from_index": 8,
+        "to_index": 55,
+        "from_speed": 18,
+        "to_speed": 122,
+        "constant": "-1/1098",
+        "radius_coefficient": "35/549"
+      }
+    ],
+    "negative_cycle_bound": "1/70",
+    "threshold": "1/70",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/70",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 73,
+    "seed": 260138022,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 68,
+        "from_speed": 2,
+        "to_speed": 142,
+        "constant": "-1/142",
+        "radius_coefficient": "36/71"
+      },
+      {
+        "from_index": 68,
+        "to_index": 0,
+        "from_speed": 142,
+        "to_speed": 2,
+        "constant": "-1/142",
+        "radius_coefficient": "36/71"
+      }
+    ],
+    "negative_cycle_bound": "1/72",
+    "threshold": "1/74",
+    "bound_minus_threshold": "1/2664",
+    "chosen_chain_upper": "10877751110887831/775946240000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 73,
+    "seed": 260138023,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 72,
+        "from_speed": 2,
+        "to_speed": 142,
+        "constant": "-1/142",
+        "radius_coefficient": "36/71"
+      },
+      {
+        "from_index": 72,
+        "to_index": 0,
+        "from_speed": 142,
+        "to_speed": 2,
+        "constant": "-1/142",
+        "radius_coefficient": "36/71"
+      }
+    ],
+    "negative_cycle_bound": "1/72",
+    "threshold": "1/74",
+    "bound_minus_threshold": "1/2664",
+    "chosen_chain_upper": "10877751110887831/775946240000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 74,
+    "seed": 260138025,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 25,
+        "to_index": 47,
+        "from_speed": 52,
+        "to_speed": 98,
+        "constant": "-1/2548",
+        "radius_coefficient": "75/2548"
+      },
+      {
+        "from_index": 47,
+        "to_index": 25,
+        "from_speed": 98,
+        "to_speed": 52,
+        "constant": "-1/2548",
+        "radius_coefficient": "75/2548"
+      }
+    ],
+    "negative_cycle_bound": "1/75",
+    "threshold": "1/75",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "36074862608629/2621440000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 74,
+    "seed": 260138024,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 5,
+        "to_index": 66,
+        "from_speed": 10,
+        "to_speed": 136,
+        "constant": "-1/680",
+        "radius_coefficient": "73/680"
+      },
+      {
+        "from_index": 66,
+        "to_index": 5,
+        "from_speed": 136,
+        "to_speed": 10,
+        "constant": "-1/680",
+        "radius_coefficient": "73/680"
+      }
+    ],
+    "negative_cycle_bound": "1/73",
+    "threshold": "1/75",
+    "bound_minus_threshold": "2/5475",
+    "chosen_chain_upper": "36074862608629/2621440000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 70,
+    "seed": 260138017,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 67,
+        "from_speed": 2,
+        "to_speed": 140,
+        "constant": "-1/140",
+        "radius_coefficient": "71/140"
+      },
+      {
+        "from_index": 66,
+        "to_index": 0,
+        "from_speed": 138,
+        "to_speed": 2,
+        "constant": "-1/138",
+        "radius_coefficient": "35/69"
+      },
+      {
+        "from_index": 63,
+        "to_index": 66,
+        "from_speed": 130,
+        "to_speed": 138,
+        "constant": "-1/4485",
+        "radius_coefficient": "67/4485"
+      },
+      {
+        "from_index": 62,
+        "to_index": 63,
+        "from_speed": 128,
+        "to_speed": 130,
+        "constant": "-1/4160",
+        "radius_coefficient": "129/8320"
+      },
+      {
+        "from_index": 4,
+        "to_index": 62,
+        "from_speed": 9,
+        "to_speed": 128,
+        "constant": "-49/576",
+        "radius_coefficient": "137/1152"
+      },
+      {
+        "from_index": 67,
+        "to_index": 4,
+        "from_speed": 140,
+        "to_speed": 9,
+        "constant": "103/1260",
+        "radius_coefficient": "149/1260"
+      }
+    ],
+    "negative_cycle_bound": "109562/7727753",
+    "threshold": "1/71",
+    "bound_minus_threshold": "51149/548670463",
+    "chosen_chain_upper": "10635556585607763/744488960000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 75,
+    "seed": 260138026,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 17,
+        "to_index": 53,
+        "from_speed": 36,
+        "to_speed": 110,
+        "constant": "-1/1980",
+        "radius_coefficient": "73/1980"
+      },
+      {
+        "from_index": 53,
+        "to_index": 17,
+        "from_speed": 110,
+        "to_speed": 36,
+        "constant": "-1/1980",
+        "radius_coefficient": "73/1980"
+      }
+    ],
+    "negative_cycle_bound": "1/73",
+    "threshold": "1/76",
+    "bound_minus_threshold": "3/5548",
+    "chosen_chain_upper": "548337908853033/39845888000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 75,
+    "seed": 260138027,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 46,
+        "to_index": 30,
+        "from_speed": 94,
+        "to_speed": 62,
+        "constant": "-1/2914",
+        "radius_coefficient": "39/1457"
+      },
+      {
+        "from_index": 4,
+        "to_index": 46,
+        "from_speed": 9,
+        "to_speed": 94,
+        "constant": "-4/47",
+        "radius_coefficient": "103/846"
+      },
+      {
+        "from_index": 53,
+        "to_index": 4,
+        "from_speed": 110,
+        "to_speed": 9,
+        "constant": "9/110",
+        "radius_coefficient": "119/990"
+      },
+      {
+        "from_index": 36,
+        "to_index": 53,
+        "from_speed": 74,
+        "to_speed": 110,
+        "constant": "-1/4070",
+        "radius_coefficient": "46/2035"
+      },
+      {
+        "from_index": 1,
+        "to_index": 36,
+        "from_speed": 3,
+        "to_speed": 74,
+        "constant": "-19/74",
+        "radius_coefficient": "77/222"
+      },
+      {
+        "from_index": 30,
+        "to_index": 1,
+        "from_speed": 62,
+        "to_speed": 3,
+        "constant": "23/93",
+        "radius_coefficient": "65/186"
+      }
+    ],
+    "negative_cycle_bound": "355497/26354926",
+    "threshold": "1/76",
+    "bound_minus_threshold": "331423/1001487188",
+    "chosen_chain_upper": "548337908853033/39845888000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 76,
+    "seed": 260138028,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 28,
+        "to_index": 42,
+        "from_speed": 58,
+        "to_speed": 86,
+        "constant": "-1/2494",
+        "radius_coefficient": "36/1247"
+      },
+      {
+        "from_index": 49,
+        "to_index": 28,
+        "from_speed": 102,
+        "to_speed": 58,
+        "constant": "-1/2958",
+        "radius_coefficient": "40/1479"
+      },
+      {
+        "from_index": 4,
+        "to_index": 49,
+        "from_speed": 9,
+        "to_speed": 102,
+        "constant": "-13/153",
+        "radius_coefficient": "37/306"
+      },
+      {
+        "from_index": 71,
+        "to_index": 4,
+        "from_speed": 148,
+        "to_speed": 9,
+        "constant": "109/1332",
+        "radius_coefficient": "157/1332"
+      },
+      {
+        "from_index": 0,
+        "to_index": 71,
+        "from_speed": 2,
+        "to_speed": 148,
+        "constant": "-1/148",
+        "radius_coefficient": "75/148"
+      },
+      {
+        "from_index": 70,
+        "to_index": 0,
+        "from_speed": 146,
+        "to_speed": 2,
+        "constant": "-1/146",
+        "radius_coefficient": "37/73"
+      },
+      {
+        "from_index": 62,
+        "to_index": 70,
+        "from_speed": 128,
+        "to_speed": 146,
+        "constant": "-1/4672",
+        "radius_coefficient": "137/9344"
+      },
+      {
+        "from_index": 42,
+        "to_index": 62,
+        "from_speed": 86,
+        "to_speed": 128,
+        "constant": "-1/5504",
+        "radius_coefficient": "107/5504"
+      }
+    ],
+    "negative_cycle_bound": "1179153815/88547489398",
+    "threshold": "1/77",
+    "bound_minus_threshold": "2247354357/6818156683646",
+    "chosen_chain_upper": "3967584866532599/293601280000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 77,
+    "seed": 260138030,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 69,
+        "from_speed": 2,
+        "to_speed": 150,
+        "constant": "-1/150",
+        "radius_coefficient": "38/75"
+      },
+      {
+        "from_index": 68,
+        "to_index": 0,
+        "from_speed": 148,
+        "to_speed": 2,
+        "constant": "-1/148",
+        "radius_coefficient": "75/148"
+      },
+      {
+        "from_index": 57,
+        "to_index": 68,
+        "from_speed": 120,
+        "to_speed": 148,
+        "constant": "-1/4440",
+        "radius_coefficient": "67/4440"
+      },
+      {
+        "from_index": 17,
+        "to_index": 57,
+        "from_speed": 38,
+        "to_speed": 120,
+        "constant": "-1/2280",
+        "radius_coefficient": "79/2280"
+      },
+      {
+        "from_index": 69,
+        "to_index": 17,
+        "from_speed": 150,
+        "to_speed": 38,
+        "constant": "-1/2850",
+        "radius_coefficient": "47/1425"
+      }
+    ],
+    "negative_cycle_bound": "1015/77059",
+    "threshold": "1/78",
+    "bound_minus_threshold": "2111/6010602",
+    "chosen_chain_upper": "10904340242111083/817889280000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 77,
+    "seed": 260138031,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 69,
+        "to_index": 58,
+        "from_speed": 142,
+        "to_speed": 120,
+        "constant": "-1/8520",
+        "radius_coefficient": "131/8520"
+      },
+      {
+        "from_index": 3,
+        "to_index": 69,
+        "from_speed": 6,
+        "to_speed": 142,
+        "constant": "-1/426",
+        "radius_coefficient": "37/213"
+      },
+      {
+        "from_index": 72,
+        "to_index": 3,
+        "from_speed": 148,
+        "to_speed": 6,
+        "constant": "-1/444",
+        "radius_coefficient": "77/444"
+      },
+      {
+        "from_index": 58,
+        "to_index": 72,
+        "from_speed": 120,
+        "to_speed": 148,
+        "constant": "-1/4440",
+        "radius_coefficient": "67/4440"
+      }
+    ],
+    "negative_cycle_bound": "779/59517",
+    "threshold": "1/78",
+    "bound_minus_threshold": "415/1547442",
+    "chosen_chain_upper": "10904340242111083/817889280000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 78,
+    "seed": 260138032,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 73,
+        "from_speed": 2,
+        "to_speed": 150,
+        "constant": "-1/150",
+        "radius_coefficient": "38/75"
+      },
+      {
+        "from_index": 73,
+        "to_index": 0,
+        "from_speed": 150,
+        "to_speed": 2,
+        "constant": "-1/150",
+        "radius_coefficient": "38/75"
+      }
+    ],
+    "negative_cycle_bound": "1/76",
+    "threshold": "1/79",
+    "bound_minus_threshold": "3/6004",
+    "chosen_chain_upper": "343629030216253/25886720000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 85,
+    "seed": 260138035,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 56,
+        "to_index": 29,
+        "from_speed": 114,
+        "to_speed": 58,
+        "constant": "-1/3306",
+        "radius_coefficient": "43/1653"
+      },
+      {
+        "from_index": 29,
+        "to_index": 56,
+        "from_speed": 58,
+        "to_speed": 114,
+        "constant": "-1/3306",
+        "radius_coefficient": "43/1653"
+      }
+    ],
+    "negative_cycle_bound": "1/86",
+    "threshold": "1/86",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/86",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 85,
+    "seed": 260138034,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 10,
+        "to_index": 75,
+        "from_speed": 18,
+        "to_speed": 154,
+        "constant": "-1/1386",
+        "radius_coefficient": "43/693"
+      },
+      {
+        "from_index": 75,
+        "to_index": 10,
+        "from_speed": 154,
+        "to_speed": 18,
+        "constant": "-1/1386",
+        "radius_coefficient": "43/693"
+      }
+    ],
+    "negative_cycle_bound": "1/86",
+    "threshold": "1/86",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/86",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 78,
+    "seed": 260138033,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 56,
+        "to_index": 77,
+        "from_speed": 148,
+        "to_speed": 2,
+        "constant": "73/148",
+        "radius_coefficient": "75/148"
+      },
+      {
+        "from_index": 53,
+        "to_index": 56,
+        "from_speed": 110,
+        "to_speed": 148,
+        "constant": "-1/8140",
+        "radius_coefficient": "129/8140"
+      },
+      {
+        "from_index": 36,
+        "to_index": 53,
+        "from_speed": 74,
+        "to_speed": 110,
+        "constant": "-1/4070",
+        "radius_coefficient": "46/2035"
+      },
+      {
+        "from_index": 42,
+        "to_index": 36,
+        "from_speed": 86,
+        "to_speed": 74,
+        "constant": "-1/3182",
+        "radius_coefficient": "40/1591"
+      },
+      {
+        "from_index": 0,
+        "to_index": 42,
+        "from_speed": 150,
+        "to_speed": 86,
+        "constant": "-1/6450",
+        "radius_coefficient": "59/3225"
+      },
+      {
+        "from_index": 77,
+        "to_index": 0,
+        "from_speed": 2,
+        "to_speed": 150,
+        "constant": "-38/75",
+        "radius_coefficient": "38/75"
+      }
+    ],
+    "negative_cycle_bound": "37438/2875357",
+    "threshold": "1/79",
+    "bound_minus_threshold": "82245/227153203",
+    "chosen_chain_upper": "343629030216253/25886720000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 86,
+    "seed": 260138036,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 66,
+        "to_index": 19,
+        "from_speed": 136,
+        "to_speed": 38,
+        "constant": "6/323",
+        "radius_coefficient": "87/2584"
+      },
+      {
+        "from_index": 19,
+        "to_index": 66,
+        "from_speed": 38,
+        "to_speed": 136,
+        "constant": "-25/1292",
+        "radius_coefficient": "87/2584"
+      }
+    ],
+    "negative_cycle_bound": "1/87",
+    "threshold": "1/87",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/87",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 76,
+    "seed": 260138029,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 5,
+        "to_index": 70,
+        "from_speed": 10,
+        "to_speed": 146,
+        "constant": "-1/730",
+        "radius_coefficient": "39/365"
+      },
+      {
+        "from_index": 75,
+        "to_index": 5,
+        "from_speed": 142,
+        "to_speed": 10,
+        "constant": "-1/710",
+        "radius_coefficient": "38/355"
+      },
+      {
+        "from_index": 3,
+        "to_index": 75,
+        "from_speed": 6,
+        "to_speed": 142,
+        "constant": "-1/426",
+        "radius_coefficient": "37/213"
+      },
+      {
+        "from_index": 70,
+        "to_index": 3,
+        "from_speed": 146,
+        "to_speed": 6,
+        "constant": "-1/438",
+        "radius_coefficient": "38/219"
+      }
+    ],
+    "negative_cycle_bound": "72/5453",
+    "threshold": "1/77",
+    "bound_minus_threshold": "13/59983",
+    "chosen_chain_upper": "3967584866532599/293601280000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 86,
+    "seed": 260138037,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 78,
+        "to_index": 8,
+        "from_speed": 160,
+        "to_speed": 14,
+        "constant": "9/140",
+        "radius_coefficient": "87/1120"
+      },
+      {
+        "from_index": 8,
+        "to_index": 78,
+        "from_speed": 14,
+        "to_speed": 160,
+        "constant": "-37/560",
+        "radius_coefficient": "87/1120"
+      }
+    ],
+    "negative_cycle_bound": "1/87",
+    "threshold": "1/87",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/87",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 87,
+    "seed": 260138038,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 85,
+        "to_index": 0,
+        "from_speed": 174,
+        "to_speed": 2,
+        "constant": "-1/174",
+        "radius_coefficient": "44/87"
+      },
+      {
+        "from_index": 0,
+        "to_index": 85,
+        "from_speed": 2,
+        "to_speed": 174,
+        "constant": "-1/174",
+        "radius_coefficient": "44/87"
+      }
+    ],
+    "negative_cycle_bound": "1/88",
+    "threshold": "1/88",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/88",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 87,
+    "seed": 260138039,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 82,
+        "to_index": 76,
+        "from_speed": 14,
+        "to_speed": 162,
+        "constant": "-1/1134",
+        "radius_coefficient": "44/567"
+      },
+      {
+        "from_index": 76,
+        "to_index": 82,
+        "from_speed": 162,
+        "to_speed": 14,
+        "constant": "-1/1134",
+        "radius_coefficient": "44/567"
+      }
+    ],
+    "negative_cycle_bound": "1/88",
+    "threshold": "1/88",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/88",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 88,
+    "seed": 260138041,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 86,
+        "from_speed": 2,
+        "to_speed": 176,
+        "constant": "-1/176",
+        "radius_coefficient": "89/176"
+      },
+      {
+        "from_index": 86,
+        "to_index": 0,
+        "from_speed": 176,
+        "to_speed": 2,
+        "constant": "-1/176",
+        "radius_coefficient": "89/176"
+      }
+    ],
+    "negative_cycle_bound": "1/89",
+    "threshold": "1/89",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/89",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 88,
+    "seed": 260138040,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 86,
+        "from_speed": 2,
+        "to_speed": 176,
+        "constant": "-1/176",
+        "radius_coefficient": "89/176"
+      },
+      {
+        "from_index": 86,
+        "to_index": 0,
+        "from_speed": 176,
+        "to_speed": 2,
+        "constant": "-1/176",
+        "radius_coefficient": "89/176"
+      }
+    ],
+    "negative_cycle_bound": "1/89",
+    "threshold": "1/89",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/89",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 89,
+    "seed": 260138042,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 80,
+        "to_index": 78,
+        "from_speed": 178,
+        "to_speed": 174,
+        "constant": "-1/7743",
+        "radius_coefficient": "88/7743"
+      },
+      {
+        "from_index": 0,
+        "to_index": 80,
+        "from_speed": 2,
+        "to_speed": 178,
+        "constant": "-1/178",
+        "radius_coefficient": "45/89"
+      },
+      {
+        "from_index": 78,
+        "to_index": 0,
+        "from_speed": 174,
+        "to_speed": 2,
+        "constant": "-1/174",
+        "radius_coefficient": "44/87"
+      }
+    ],
+    "negative_cycle_bound": "89/7919",
+    "threshold": "1/90",
+    "bound_minus_threshold": "91/712710",
+    "chosen_chain_upper": "355400991816403/31457280000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 90,
+    "seed": 260138044,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 85,
+        "to_index": 0,
+        "from_speed": 176,
+        "to_speed": 2,
+        "constant": "-1/176",
+        "radius_coefficient": "89/176"
+      },
+      {
+        "from_index": 0,
+        "to_index": 85,
+        "from_speed": 2,
+        "to_speed": 176,
+        "constant": "-1/176",
+        "radius_coefficient": "89/176"
+      }
+    ],
+    "negative_cycle_bound": "1/89",
+    "threshold": "1/91",
+    "bound_minus_threshold": "2/8099",
+    "chosen_chain_upper": "538085052692651/47710208000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 89,
+    "seed": 260138043,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 8,
+        "to_index": 81,
+        "from_speed": 14,
+        "to_speed": 166,
+        "constant": "-1/1162",
+        "radius_coefficient": "45/581"
+      },
+      {
+        "from_index": 79,
+        "to_index": 8,
+        "from_speed": 162,
+        "to_speed": 14,
+        "constant": "-1/1134",
+        "radius_coefficient": "44/567"
+      },
+      {
+        "from_index": 81,
+        "to_index": 79,
+        "from_speed": 166,
+        "to_speed": 162,
+        "constant": "-1/6723",
+        "radius_coefficient": "82/6723"
+      }
+    ],
+    "negative_cycle_bound": "89/7871",
+    "threshold": "1/90",
+    "bound_minus_threshold": "139/708390",
+    "chosen_chain_upper": "27014839756921/2359296000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 90,
+    "seed": 260138045,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 72,
+        "from_speed": 2,
+        "to_speed": 180,
+        "constant": "-1/180",
+        "radius_coefficient": "91/180"
+      },
+      {
+        "from_index": 85,
+        "to_index": 0,
+        "from_speed": 176,
+        "to_speed": 2,
+        "constant": "-1/176",
+        "radius_coefficient": "89/176"
+      },
+      {
+        "from_index": 72,
+        "to_index": 85,
+        "from_speed": 180,
+        "to_speed": 176,
+        "constant": "-1/7920",
+        "radius_coefficient": "89/7920"
+      }
+    ],
+    "negative_cycle_bound": "45/4049",
+    "threshold": "1/91",
+    "bound_minus_threshold": "46/368459",
+    "chosen_chain_upper": "538085052692651/47710208000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 91,
+    "seed": 260138047,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 86,
+        "to_index": 0,
+        "from_speed": 176,
+        "to_speed": 2,
+        "constant": "-1/176",
+        "radius_coefficient": "89/176"
+      },
+      {
+        "from_index": 0,
+        "to_index": 86,
+        "from_speed": 2,
+        "to_speed": 176,
+        "constant": "-1/176",
+        "radius_coefficient": "89/176"
+      }
+    ],
+    "negative_cycle_bound": "1/89",
+    "threshold": "1/92",
+    "bound_minus_threshold": "3/8188",
+    "chosen_chain_upper": "679997596682989/60293120000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 91,
+    "seed": 260138046,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 74,
+        "to_index": 12,
+        "from_speed": 154,
+        "to_speed": 26,
+        "constant": "-1/2002",
+        "radius_coefficient": "45/1001"
+      },
+      {
+        "from_index": 12,
+        "to_index": 74,
+        "from_speed": 26,
+        "to_speed": 154,
+        "constant": "-1/2002",
+        "radius_coefficient": "45/1001"
+      }
+    ],
+    "negative_cycle_bound": "1/90",
+    "threshold": "1/92",
+    "bound_minus_threshold": "1/4140",
+    "chosen_chain_upper": "2709803154147477/241172480000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 92,
+    "seed": 260138048,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 89,
+        "to_index": 87,
+        "from_speed": 184,
+        "to_speed": 180,
+        "constant": "-1/8280",
+        "radius_coefficient": "91/8280"
+      },
+      {
+        "from_index": 0,
+        "to_index": 89,
+        "from_speed": 2,
+        "to_speed": 184,
+        "constant": "-1/184",
+        "radius_coefficient": "93/184"
+      },
+      {
+        "from_index": 87,
+        "to_index": 0,
+        "from_speed": 180,
+        "to_speed": 2,
+        "constant": "-1/180",
+        "radius_coefficient": "91/180"
+      }
+    ],
+    "negative_cycle_bound": "46/4231",
+    "threshold": "1/93",
+    "bound_minus_threshold": "47/393483",
+    "chosen_chain_upper": "1068449833390579/97517568000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 92,
+    "seed": 260138049,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 88,
+        "from_speed": 2,
+        "to_speed": 182,
+        "constant": "-1/182",
+        "radius_coefficient": "46/91"
+      },
+      {
+        "from_index": 88,
+        "to_index": 0,
+        "from_speed": 182,
+        "to_speed": 2,
+        "constant": "-1/182",
+        "radius_coefficient": "46/91"
+      }
+    ],
+    "negative_cycle_bound": "1/92",
+    "threshold": "1/93",
+    "bound_minus_threshold": "1/8556",
+    "chosen_chain_upper": "1068449833390579/97517568000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 93,
+    "seed": 260138050,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 37,
+        "to_index": 65,
+        "from_speed": 27,
+        "to_speed": 134,
+        "constant": "-35/3618",
+        "radius_coefficient": "161/3618"
+      },
+      {
+        "from_index": 88,
+        "to_index": 37,
+        "from_speed": 182,
+        "to_speed": 27,
+        "constant": "8/2457",
+        "radius_coefficient": "209/4914"
+      },
+      {
+        "from_index": 0,
+        "to_index": 88,
+        "from_speed": 2,
+        "to_speed": 182,
+        "constant": "0",
+        "radius_coefficient": "46/91"
+      },
+      {
+        "from_index": 87,
+        "to_index": 0,
+        "from_speed": 135,
+        "to_speed": 2,
+        "constant": "-1/135",
+        "radius_coefficient": "137/270"
+      },
+      {
+        "from_index": 65,
+        "to_index": 87,
+        "from_speed": 134,
+        "to_speed": 135,
+        "constant": "16/9045",
+        "radius_coefficient": "269/18090"
+      }
+    ],
+    "negative_cycle_bound": "19847/1835178",
+    "threshold": "1/94",
+    "bound_minus_threshold": "7610/43126683",
+    "chosen_chain_upper": "2158382726668173/197132288000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "cycle",
+    "n": 93,
+    "seed": 260138051,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 87,
+        "to_index": 0,
+        "from_speed": 135,
+        "to_speed": 2,
+        "constant": "-1/135",
+        "radius_coefficient": "137/270"
+      },
+      {
+        "from_index": 13,
+        "to_index": 87,
+        "from_speed": 26,
+        "to_speed": 135,
+        "constant": "1/702",
+        "radius_coefficient": "161/3510"
+      },
+      {
+        "from_index": 37,
+        "to_index": 13,
+        "from_speed": 27,
+        "to_speed": 26,
+        "constant": "-7/702",
+        "radius_coefficient": "53/702"
+      },
+      {
+        "from_index": 88,
+        "to_index": 37,
+        "from_speed": 182,
+        "to_speed": 27,
+        "constant": "43/4914",
+        "radius_coefficient": "209/4914"
+      },
+      {
+        "from_index": 0,
+        "to_index": 88,
+        "from_speed": 2,
+        "to_speed": 182,
+        "constant": "-1/182",
+        "radius_coefficient": "46/91"
+      }
+    ],
+    "negative_cycle_bound": "52/4819",
+    "threshold": "1/94",
+    "bound_minus_threshold": "69/452986",
+    "chosen_chain_upper": "4316765438635983/394264576000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 62,
+    "seed": 260140002,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 59,
+        "to_index": 2,
+        "from_speed": 122,
+        "to_speed": 4,
+        "constant": "-1/244",
+        "radius_coefficient": "63/244"
+      },
+      {
+        "from_index": 2,
+        "to_index": 59,
+        "from_speed": 4,
+        "to_speed": 122,
+        "constant": "-1/244",
+        "radius_coefficient": "63/244"
+      }
+    ],
+    "negative_cycle_bound": "1/63",
+    "threshold": "1/63",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/63",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 59,
+    "seed": 260140004,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 28,
+        "to_index": 30,
+        "from_speed": 58,
+        "to_speed": 62,
+        "constant": "-1/1798",
+        "radius_coefficient": "30/899"
+      },
+      {
+        "from_index": 30,
+        "to_index": 28,
+        "from_speed": 62,
+        "to_speed": 58,
+        "constant": "-1/1798",
+        "radius_coefficient": "30/899"
+      }
+    ],
+    "negative_cycle_bound": "1/60",
+    "threshold": "1/60",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/60",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 94,
+    "seed": 260140000,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 88,
+        "from_speed": 2,
+        "to_speed": 182,
+        "constant": "-1/182",
+        "radius_coefficient": "46/91"
+      },
+      {
+        "from_index": 88,
+        "to_index": 0,
+        "from_speed": 182,
+        "to_speed": 2,
+        "constant": "-1/182",
+        "radius_coefficient": "46/91"
+      }
+    ],
+    "negative_cycle_bound": "1/92",
+    "threshold": "1/95",
+    "bound_minus_threshold": "3/8740",
+    "chosen_chain_upper": "1745075399726077/159383552000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 59,
+    "seed": 260140005,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 28,
+        "to_index": 30,
+        "from_speed": 58,
+        "to_speed": 62,
+        "constant": "-1/1798",
+        "radius_coefficient": "30/899"
+      },
+      {
+        "from_index": 30,
+        "to_index": 28,
+        "from_speed": 62,
+        "to_speed": 58,
+        "constant": "-1/1798",
+        "radius_coefficient": "30/899"
+      }
+    ],
+    "negative_cycle_bound": "1/60",
+    "threshold": "1/60",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/60",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 61,
+    "seed": 260140006,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 53,
+        "to_index": 13,
+        "from_speed": 2,
+        "to_speed": 122,
+        "constant": "-1/2",
+        "radius_coefficient": "31/61"
+      },
+      {
+        "from_index": 13,
+        "to_index": 53,
+        "from_speed": 122,
+        "to_speed": 2,
+        "constant": "59/122",
+        "radius_coefficient": "31/61"
+      }
+    ],
+    "negative_cycle_bound": "1/62",
+    "threshold": "1/62",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/62",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 61,
+    "seed": 260140007,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 53,
+        "to_index": 13,
+        "from_speed": 2,
+        "to_speed": 122,
+        "constant": "-1/2",
+        "radius_coefficient": "31/61"
+      },
+      {
+        "from_index": 13,
+        "to_index": 53,
+        "from_speed": 122,
+        "to_speed": 2,
+        "constant": "59/122",
+        "radius_coefficient": "31/61"
+      }
+    ],
+    "negative_cycle_bound": "1/62",
+    "threshold": "1/62",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/62",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 62,
+    "seed": 260140003,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 59,
+        "to_index": 2,
+        "from_speed": 122,
+        "to_speed": 4,
+        "constant": "-1/244",
+        "radius_coefficient": "63/244"
+      },
+      {
+        "from_index": 2,
+        "to_index": 59,
+        "from_speed": 4,
+        "to_speed": 122,
+        "constant": "-1/244",
+        "radius_coefficient": "63/244"
+      }
+    ],
+    "negative_cycle_bound": "1/63",
+    "threshold": "1/63",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/63",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 69,
+    "seed": 260140008,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 55,
+        "to_index": 8,
+        "from_speed": 122,
+        "to_speed": 18,
+        "constant": "-1/1098",
+        "radius_coefficient": "35/549"
+      },
+      {
+        "from_index": 8,
+        "to_index": 55,
+        "from_speed": 18,
+        "to_speed": 122,
+        "constant": "-1/1098",
+        "radius_coefficient": "35/549"
+      }
+    ],
+    "negative_cycle_bound": "1/70",
+    "threshold": "1/70",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/70",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 69,
+    "seed": 260140009,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 55,
+        "to_index": 8,
+        "from_speed": 122,
+        "to_speed": 18,
+        "constant": "-1/1098",
+        "radius_coefficient": "35/549"
+      },
+      {
+        "from_index": 8,
+        "to_index": 55,
+        "from_speed": 18,
+        "to_speed": 122,
+        "constant": "-1/1098",
+        "radius_coefficient": "35/549"
+      }
+    ],
+    "negative_cycle_bound": "1/70",
+    "threshold": "1/70",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/70",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 71,
+    "seed": 260140011,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 68,
+        "to_index": 0,
+        "from_speed": 142,
+        "to_speed": 2,
+        "constant": "-1/142",
+        "radius_coefficient": "36/71"
+      },
+      {
+        "from_index": 0,
+        "to_index": 68,
+        "from_speed": 2,
+        "to_speed": 142,
+        "constant": "-1/142",
+        "radius_coefficient": "36/71"
+      }
+    ],
+    "negative_cycle_bound": "1/72",
+    "threshold": "1/72",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/72",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 94,
+    "seed": 260140001,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 88,
+        "from_speed": 2,
+        "to_speed": 182,
+        "constant": "-1/182",
+        "radius_coefficient": "46/91"
+      },
+      {
+        "from_index": 88,
+        "to_index": 0,
+        "from_speed": 182,
+        "to_speed": 2,
+        "constant": "-1/182",
+        "radius_coefficient": "46/91"
+      }
+    ],
+    "negative_cycle_bound": "1/92",
+    "threshold": "1/95",
+    "bound_minus_threshold": "3/8740",
+    "chosen_chain_upper": "1745075399726077/159383552000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 85,
+    "seed": 260140012,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 56,
+        "to_index": 29,
+        "from_speed": 114,
+        "to_speed": 58,
+        "constant": "-1/3306",
+        "radius_coefficient": "43/1653"
+      },
+      {
+        "from_index": 29,
+        "to_index": 56,
+        "from_speed": 58,
+        "to_speed": 114,
+        "constant": "-1/3306",
+        "radius_coefficient": "43/1653"
+      }
+    ],
+    "negative_cycle_bound": "1/86",
+    "threshold": "1/86",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/86",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 85,
+    "seed": 260140013,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 56,
+        "to_index": 29,
+        "from_speed": 114,
+        "to_speed": 58,
+        "constant": "-1/3306",
+        "radius_coefficient": "43/1653"
+      },
+      {
+        "from_index": 29,
+        "to_index": 56,
+        "from_speed": 58,
+        "to_speed": 114,
+        "constant": "-1/3306",
+        "radius_coefficient": "43/1653"
+      }
+    ],
+    "negative_cycle_bound": "1/86",
+    "threshold": "1/86",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/86",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 86,
+    "seed": 260140014,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 66,
+        "to_index": 19,
+        "from_speed": 136,
+        "to_speed": 38,
+        "constant": "6/323",
+        "radius_coefficient": "87/2584"
+      },
+      {
+        "from_index": 19,
+        "to_index": 66,
+        "from_speed": 38,
+        "to_speed": 136,
+        "constant": "-25/1292",
+        "radius_coefficient": "87/2584"
+      }
+    ],
+    "negative_cycle_bound": "1/87",
+    "threshold": "1/87",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/87",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 71,
+    "seed": 260140010,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 68,
+        "to_index": 0,
+        "from_speed": 142,
+        "to_speed": 2,
+        "constant": "-1/142",
+        "radius_coefficient": "36/71"
+      },
+      {
+        "from_index": 0,
+        "to_index": 68,
+        "from_speed": 2,
+        "to_speed": 142,
+        "constant": "-1/142",
+        "radius_coefficient": "36/71"
+      }
+    ],
+    "negative_cycle_bound": "1/72",
+    "threshold": "1/72",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/72",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 86,
+    "seed": 260140015,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 66,
+        "to_index": 19,
+        "from_speed": 136,
+        "to_speed": 38,
+        "constant": "6/323",
+        "radius_coefficient": "87/2584"
+      },
+      {
+        "from_index": 19,
+        "to_index": 66,
+        "from_speed": 38,
+        "to_speed": 136,
+        "constant": "-25/1292",
+        "radius_coefficient": "87/2584"
+      }
+    ],
+    "negative_cycle_bound": "1/87",
+    "threshold": "1/87",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/87",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 87,
+    "seed": 260140016,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 85,
+        "to_index": 0,
+        "from_speed": 174,
+        "to_speed": 2,
+        "constant": "-1/174",
+        "radius_coefficient": "44/87"
+      },
+      {
+        "from_index": 0,
+        "to_index": 85,
+        "from_speed": 2,
+        "to_speed": 174,
+        "constant": "-1/174",
+        "radius_coefficient": "44/87"
+      }
+    ],
+    "negative_cycle_bound": "1/88",
+    "threshold": "1/88",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/88",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "repair",
+    "n": 58,
+    "seed": 260140020,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 49,
+        "to_index": 37,
+        "from_speed": 108,
+        "to_speed": 6,
+        "constant": "1/12",
+        "radius_coefficient": "19/108"
+      },
+      {
+        "from_index": 21,
+        "to_index": 49,
+        "from_speed": 216,
+        "to_speed": 108,
+        "constant": "0",
+        "radius_coefficient": "1/72"
+      },
+      {
+        "from_index": 17,
+        "to_index": 21,
+        "from_speed": 60,
+        "to_speed": 216,
+        "constant": "-13/1080",
+        "radius_coefficient": "23/1080"
+      },
+      {
+        "from_index": 24,
+        "to_index": 17,
+        "from_speed": 68,
+        "to_speed": 60,
+        "constant": "7/1020",
+        "radius_coefficient": "8/255"
+      },
+      {
+        "from_index": 3,
+        "to_index": 24,
+        "from_speed": 22,
+        "to_speed": 68,
+        "constant": "-4/187",
+        "radius_coefficient": "45/748"
+      },
+      {
+        "from_index": 44,
+        "to_index": 3,
+        "from_speed": 28,
+        "to_speed": 22,
+        "constant": "3/154",
+        "radius_coefficient": "25/308"
+      },
+      {
+        "from_index": 31,
+        "to_index": 44,
+        "from_speed": 168,
+        "to_speed": 28,
+        "constant": "0",
+        "radius_coefficient": "1/24"
+      },
+      {
+        "from_index": 2,
+        "to_index": 31,
+        "from_speed": 45,
+        "to_speed": 168,
+        "constant": "-1/168",
+        "radius_coefficient": "71/2520"
+      },
+      {
+        "from_index": 5,
+        "to_index": 2,
+        "from_speed": 66,
+        "to_speed": 45,
+        "constant": "1/330",
+        "radius_coefficient": "37/990"
+      },
+      {
+        "from_index": 18,
+        "to_index": 5,
+        "from_speed": 48,
+        "to_speed": 66,
+        "constant": "-1/66",
+        "radius_coefficient": "19/528"
+      },
+      {
+        "from_index": 50,
+        "to_index": 18,
+        "from_speed": 80,
+        "to_speed": 48,
+        "constant": "1/80",
+        "radius_coefficient": "1/30"
+      },
+      {
+        "from_index": 37,
+        "to_index": 50,
+        "from_speed": 6,
+        "to_speed": 80,
+        "constant": "-1/12",
+        "radius_coefficient": "43/240"
+      }
+    ],
+    "negative_cycle_bound": "35789/2090928",
+    "threshold": "1/59",
+    "bound_minus_threshold": "20623/123364752",
+    "chosen_chain_upper": "10629961305954979/618659840000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "polytope",
+    "n": 62,
+    "seed": 260141002,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 59,
+        "to_index": 2,
+        "from_speed": 122,
+        "to_speed": 4,
+        "constant": "-1/244",
+        "radius_coefficient": "63/244"
+      },
+      {
+        "from_index": 2,
+        "to_index": 59,
+        "from_speed": 4,
+        "to_speed": 122,
+        "constant": "-1/244",
+        "radius_coefficient": "63/244"
+      }
+    ],
+    "negative_cycle_bound": "1/63",
+    "threshold": "1/63",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/63",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "polytope",
+    "n": 59,
+    "seed": 260141004,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 0,
+        "to_index": 57,
+        "from_speed": 2,
+        "to_speed": 118,
+        "constant": "-1/118",
+        "radius_coefficient": "30/59"
+      },
+      {
+        "from_index": 57,
+        "to_index": 0,
+        "from_speed": 118,
+        "to_speed": 2,
+        "constant": "-1/118",
+        "radius_coefficient": "30/59"
+      }
+    ],
+    "negative_cycle_bound": "1/60",
+    "threshold": "1/60",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/60",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "polytope",
+    "n": 62,
+    "seed": 260141003,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 59,
+        "to_index": 2,
+        "from_speed": 122,
+        "to_speed": 4,
+        "constant": "-1/244",
+        "radius_coefficient": "63/244"
+      },
+      {
+        "from_index": 2,
+        "to_index": 59,
+        "from_speed": 4,
+        "to_speed": 122,
+        "constant": "-1/244",
+        "radius_coefficient": "63/244"
+      }
+    ],
+    "negative_cycle_bound": "1/63",
+    "threshold": "1/63",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/63",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "polytope",
+    "n": 59,
+    "seed": 260141005,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 39,
+        "to_index": 17,
+        "from_speed": 82,
+        "to_speed": 38,
+        "constant": "-1/1558",
+        "radius_coefficient": "30/779"
+      },
+      {
+        "from_index": 17,
+        "to_index": 39,
+        "from_speed": 38,
+        "to_speed": 82,
+        "constant": "-1/1558",
+        "radius_coefficient": "30/779"
+      }
+    ],
+    "negative_cycle_bound": "1/60",
+    "threshold": "1/60",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/60",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "polytope",
+    "n": 94,
+    "seed": 260141001,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 88,
+        "to_index": 0,
+        "from_speed": 135,
+        "to_speed": 2,
+        "constant": "-1/135",
+        "radius_coefficient": "137/270"
+      },
+      {
+        "from_index": 0,
+        "to_index": 88,
+        "from_speed": 2,
+        "to_speed": 135,
+        "constant": "-1/270",
+        "radius_coefficient": "137/270"
+      }
+    ],
+    "negative_cycle_bound": "3/274",
+    "threshold": "1/95",
+    "bound_minus_threshold": "11/26030",
+    "chosen_chain_upper": "1745075399726077/159383552000000000",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  },
+  {
+    "method": "polytope",
+    "n": 61,
+    "seed": 260141007,
+    "strict_chain_feasible": false,
+    "cycle_edges": [
+      {
+        "from_index": 22,
+        "to_index": 38,
+        "from_speed": 46,
+        "to_speed": 78,
+        "constant": "-17/1794",
+        "radius_coefficient": "31/897"
+      },
+      {
+        "from_index": 38,
+        "to_index": 22,
+        "from_speed": 78,
+        "to_speed": 46,
+        "constant": "5/598",
+        "radius_coefficient": "31/897"
+      }
+    ],
+    "negative_cycle_bound": "1/62",
+    "threshold": "1/62",
+    "bound_minus_threshold": "0",
+    "chosen_chain_upper": "1/62",
+    "interpretation": "Lower bound applies solely to this cyclic interval chain, not all shifts or the dimension."
+  }
+]

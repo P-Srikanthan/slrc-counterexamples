@@ -1,0 +1,331 @@
+[
+  {
+    "n": 48,
+    "delta": "1/49",
+    "cover_intervals": 1293,
+    "equality_witness": "3/98",
+    "exact_equality": true
+  },
+  {
+    "n": 49,
+    "delta": "1/50",
+    "cover_intervals": 1367,
+    "equality_witness": "3/100",
+    "exact_equality": true
+  },
+  {
+    "n": 50,
+    "delta": "1/51",
+    "cover_intervals": 1409,
+    "equality_witness": "1/102",
+    "exact_equality": true
+  },
+  {
+    "n": 51,
+    "delta": "1/52",
+    "cover_intervals": 1466,
+    "equality_witness": "1/104",
+    "exact_equality": true
+  },
+  {
+    "n": 52,
+    "delta": "1/53",
+    "cover_intervals": 1512,
+    "equality_witness": "1/106",
+    "exact_equality": true
+  },
+  {
+    "n": 53,
+    "delta": "1/54",
+    "cover_intervals": 1602,
+    "equality_witness": "1/108",
+    "exact_equality": true
+  },
+  {
+    "n": 54,
+    "delta": "1/55",
+    "cover_intervals": 1648,
+    "equality_witness": "1/110",
+    "exact_equality": true
+  },
+  {
+    "n": 55,
+    "delta": "1/56",
+    "cover_intervals": 1716,
+    "equality_witness": "1/112",
+    "exact_equality": true
+  },
+  {
+    "n": 56,
+    "delta": "1/57",
+    "cover_intervals": 1762,
+    "equality_witness": "1/114",
+    "exact_equality": true
+  },
+  {
+    "n": 57,
+    "delta": "1/58",
+    "cover_intervals": 1823,
+    "equality_witness": "1/116",
+    "exact_equality": true
+  },
+  {
+    "n": 58,
+    "delta": "1/59",
+    "cover_intervals": 1878,
+    "equality_witness": "1/118",
+    "exact_equality": true
+  },
+  {
+    "n": 59,
+    "delta": "1/60",
+    "cover_intervals": 1984,
+    "equality_witness": "1/120",
+    "exact_equality": true
+  },
+  {
+    "n": 60,
+    "delta": "1/61",
+    "cover_intervals": 2018,
+    "equality_witness": "1/122",
+    "exact_equality": true
+  },
+  {
+    "n": 61,
+    "delta": "1/62",
+    "cover_intervals": 2126,
+    "equality_witness": "1/124",
+    "exact_equality": true
+  },
+  {
+    "n": 62,
+    "delta": "1/63",
+    "cover_intervals": 2188,
+    "equality_witness": "1/126",
+    "exact_equality": true
+  },
+  {
+    "n": 63,
+    "delta": "1/64",
+    "cover_intervals": 2253,
+    "equality_witness": "1/128",
+    "exact_equality": true
+  },
+  {
+    "n": 64,
+    "delta": "1/65",
+    "cover_intervals": 2316,
+    "equality_witness": "1/130",
+    "exact_equality": true
+  },
+  {
+    "n": 65,
+    "delta": "1/66",
+    "cover_intervals": 2401,
+    "equality_witness": "1/132",
+    "exact_equality": true
+  },
+  {
+    "n": 66,
+    "delta": "1/67",
+    "cover_intervals": 2447,
+    "equality_witness": "1/134",
+    "exact_equality": true
+  },
+  {
+    "n": 67,
+    "delta": "1/68",
+    "cover_intervals": 2572,
+    "equality_witness": "1/136",
+    "exact_equality": true
+  },
+  {
+    "n": 68,
+    "delta": "1/69",
+    "cover_intervals": 2634,
+    "equality_witness": "1/138",
+    "exact_equality": true
+  },
+  {
+    "n": 69,
+    "delta": "1/70",
+    "cover_intervals": 2710,
+    "equality_witness": "1/140",
+    "exact_equality": true
+  },
+  {
+    "n": 70,
+    "delta": "1/71",
+    "cover_intervals": 2758,
+    "equality_witness": "1/142",
+    "exact_equality": true
+  },
+  {
+    "n": 71,
+    "delta": "1/72",
+    "cover_intervals": 2888,
+    "equality_witness": "1/144",
+    "exact_equality": true
+  },
+  {
+    "n": 72,
+    "delta": "1/73",
+    "cover_intervals": 2938,
+    "equality_witness": "1/146",
+    "exact_equality": true
+  },
+  {
+    "n": 73,
+    "delta": "1/74",
+    "cover_intervals": 3069,
+    "equality_witness": "1/148",
+    "exact_equality": true
+  },
+  {
+    "n": 74,
+    "delta": "1/75",
+    "cover_intervals": 3143,
+    "equality_witness": "1/150",
+    "exact_equality": true
+  },
+  {
+    "n": 75,
+    "delta": "1/76",
+    "cover_intervals": 3215,
+    "equality_witness": "1/152",
+    "exact_equality": true
+  },
+  {
+    "n": 76,
+    "delta": "1/77",
+    "cover_intervals": 3285,
+    "equality_witness": "1/154",
+    "exact_equality": true
+  },
+  {
+    "n": 77,
+    "delta": "1/78",
+    "cover_intervals": 3389,
+    "equality_witness": "1/156",
+    "exact_equality": true
+  },
+  {
+    "n": 78,
+    "delta": "1/79",
+    "cover_intervals": 3447,
+    "equality_witness": "1/158",
+    "exact_equality": true
+  },
+  {
+    "n": 79,
+    "delta": "1/80",
+    "cover_intervals": 3593,
+    "equality_witness": "1/160",
+    "exact_equality": true
+  },
+  {
+    "n": 80,
+    "delta": "1/81",
+    "cover_intervals": 3655,
+    "equality_witness": "1/162",
+    "exact_equality": true
+  },
+  {
+    "n": 81,
+    "delta": "1/82",
+    "cover_intervals": 3753,
+    "equality_witness": "1/164",
+    "exact_equality": true
+  },
+  {
+    "n": 82,
+    "delta": "1/83",
+    "cover_intervals": 3833,
+    "equality_witness": "1/166",
+    "exact_equality": true
+  },
+  {
+    "n": 83,
+    "delta": "1/84",
+    "cover_intervals": 3985,
+    "equality_witness": "1/168",
+    "exact_equality": true
+  },
+  {
+    "n": 84,
+    "delta": "1/85",
+    "cover_intervals": 4035,
+    "equality_witness": "1/170",
+    "exact_equality": true
+  },
+  {
+    "n": 85,
+    "delta": "1/86",
+    "cover_intervals": 4149,
+    "equality_witness": "1/172",
+    "exact_equality": true
+  },
+  {
+    "n": 86,
+    "delta": "1/87",
+    "cover_intervals": 4237,
+    "equality_witness": "1/174",
+    "exact_equality": true
+  },
+  {
+    "n": 87,
+    "delta": "1/88",
+    "cover_intervals": 4341,
+    "equality_witness": "1/176",
+    "exact_equality": true
+  },
+  {
+    "n": 88,
+    "delta": "1/89",
+    "cover_intervals": 4419,
+    "equality_witness": "1/178",
+    "exact_equality": true
+  },
+  {
+    "n": 89,
+    "delta": "1/90",
+    "cover_intervals": 4583,
+    "equality_witness": "1/180",
+    "exact_equality": true
+  },
+  {
+    "n": 90,
+    "delta": "1/91",
+    "cover_intervals": 4637,
+    "equality_witness": "1/182",
+    "exact_equality": true
+  },
+  {
+    "n": 91,
+    "delta": "1/92",
+    "cover_intervals": 4769,
+    "equality_witness": "1/184",
+    "exact_equality": true
+  },
+  {
+    "n": 92,
+    "delta": "1/93",
+    "cover_intervals": 4855,
+    "equality_witness": "1/186",
+    "exact_equality": true
+  },
+  {
+    "n": 93,
+    "delta": "1/94",
+    "cover_intervals": 4963,
+    "equality_witness": "1/188",
+    "exact_equality": true
+  },
+  {
+    "n": 94,
+    "delta": "1/95",
+    "cover_intervals": 5055,
+    "equality_witness": "1/190",
+    "exact_equality": true
+  }
+]

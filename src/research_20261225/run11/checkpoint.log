@@ -1,0 +1,74 @@
+SLRC_SOLVER_CHECKPOINT_20261225T1113IST_11.json 4693359 SLRC_SOLVER_CHECKPOINT_20261225T1113IST_11_CERTIFICATES.json 2
+{
+  "gap_requested_jobs": 71,
+  "gap_completed_jobs": 71,
+  "gap_gradient_evaluations": 34819,
+  "gap_velocity_substitutions": 135,
+  "beam_requested_jobs": 34,
+  "beam_completed_jobs": 34,
+  "beam_phase_fit_calls": 87414,
+  "beam_expanded_nodes": 9720,
+  "beam_polished": 68,
+  "extension_requested_jobs": 16,
+  "extension_completed_jobs": 16,
+  "extension_phase_fit_calls": 33258,
+  "extension_polished": 64,
+  "atom_MILP_requested_jobs": 32,
+  "atom_MILP_completed_jobs": 32,
+  "atom_total_exact_atoms": 3712862,
+  "atom_unique_signature_rows": 3533306,
+  "atom_status": {
+    "1": 29,
+    "2": 3
+  },
+  "atom_walk_requested_jobs": 12,
+  "atom_walk_completed_jobs": 12,
+  "atom_walk_moves": 41993,
+  "exact_polish_jobs": 42,
+  "exact_polish_unique_chains": 1072,
+  "all_trial_vectors": 472,
+  "exact_screen_distinct_phase_vectors": 449,
+  "exact_screen_distinct_phase_vectors_not_in_prior_validator_archive": 449,
+  "exact_threshold_closed_gap_distinct": 409,
+  "exact_equality_distinct_vectors": 40,
+  "exact_equality_dimensions": [
+    59,
+    61,
+    62,
+    69,
+    71,
+    73,
+    85,
+    86,
+    87,
+    88,
+    89
+  ],
+  "open_target_strict_distinct": 0,
+  "unique_strict_records": 0,
+  "independently_verified_dimensions": 26,
+  "new_target_dimensions_pending": 0,
+  "best_bound_improvements": [
+    {
+      "n": 73,
+      "previous": "13888891/1000000000",
+      "current": "1/74"
+    },
+    {
+      "n": 72,
+      "previous": "429230175884041/30618419200000000",
+      "current": "1376147/100000000"
+    },
+    {
+      "n": 89,
+      "previous": "355400991816403/31457280000000000",
+      "current": "1/90"
+    },
+    {
+      "n": 90,
+      "previous": "538085052692651/47710208000000000",
+      "current": "5555557/500000000"
+    }
+  ]
+}
+pending []

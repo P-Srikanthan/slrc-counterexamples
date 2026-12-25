@@ -1,0 +1,42 @@
+{
+  "generated_data": [
+    {
+      "n": 65,
+      "radius": "6/397",
+      "strict_margin": "1/26202",
+      "repository_covered": true,
+      "integer_sweep_covered": true
+    },
+    {
+      "n": 66,
+      "radius": "6/403",
+      "strict_margin": "1/27001",
+      "repository_covered": true,
+      "integer_sweep_covered": true
+    },
+    {
+      "n": 81,
+      "radius": "7/575",
+      "strict_margin": "1/47150",
+      "repository_covered": true,
+      "integer_sweep_covered": true
+    },
+    {
+      "n": 84,
+      "radius": "103528213/8800000000",
+      "strict_margin": "20379/149600000000",
+      "repository_covered": true,
+      "integer_sweep_covered": true
+    },
+    {
+      "n": 67,
+      "radius": "23870157/1625000000",
+      "strict_margin": "457331/27625000000",
+      "repository_covered": true,
+      "integer_sweep_covered": true
+    }
+  ],
+  "static_tokens": [],
+  "theorem_axiom_output": null,
+  "soundness_axiom_output": null
+}
