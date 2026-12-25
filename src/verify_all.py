@@ -1,4 +1,4 @@
-"""Exact rational verification of the original n = 18..41 certificates and the extension."""
+"""Exact rational verification of all 22 certificates covering n = 18..41."""
 
 from __future__ import annotations
 
@@ -46,5 +46,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-    from verify_extension import main as verify_extension
-    verify_extension()

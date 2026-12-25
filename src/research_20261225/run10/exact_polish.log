@@ -1,5 +1,0 @@
-new near-threshold seed count 4
-71 260154002 46 {'open_target_cover': False, 'closed_target_cover': True, 'intervals': 5134, 'threshold': '1/72', 'falsification_time': '143027649143/5109331106880', 'distance_at_time': '1/72', 'exact_equality': True}
-69 260154004 47 {'open_target_cover': False, 'closed_target_cover': True, 'intervals': 4851, 'threshold': '1/70', 'falsification_time': '462079/35259840', 'distance_at_time': '1/70', 'exact_equality': True}
-86 260154005 49 {'open_target_cover': False, 'closed_target_cover': True, 'intervals': 7545, 'threshold': '1/87', 'falsification_time': '1217891/255659940', 'distance_at_time': '1/87', 'exact_equality': True}
-88 260154008 47 {'open_target_cover': False, 'closed_target_cover': True, 'intervals': 7896, 'threshold': '1/89', 'falsification_time': '5847051/1227151936', 'distance_at_time': '1/89', 'exact_equality': True}

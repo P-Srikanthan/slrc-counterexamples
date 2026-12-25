@@ -1,9 +1,0 @@
-PASS 62 cap 496 max_weight 99999998 den 100000000 speed 10 lower_bound 67973947/12500000 ceil 6
-PASS 61 cap 488 max_weight 99999999 den 100000000 speed 36 lower_bound 53515623/12500000 ceil 5
-PASS 59 cap 472 max_weight 99999998 den 100000000 speed 25 lower_bound 141273843/25000000 ceil 6
-PASS 69 cap 552 max_weight 99999999 den 100000000 speed 26 lower_bound 55508019/10000000 ceil 6
-PASS 71 cap 568 max_weight 99999998 den 100000000 speed 125 lower_bound 623401281/100000000 ceil 7
-PASS 86 cap 688 max_weight 99999998 den 100000000 speed 413 lower_bound 644272267/100000000 ceil 7
-PASS 87 cap 696 max_weight 99999998 den 100000000 speed 463 lower_bound 20481301/3125000 ceil 7
-PASS 85 cap 680 max_weight 99999998 den 100000000 speed 13 lower_bound 763649357/100000000 ceil 8
-PASS 88 cap 704 max_weight 99999998 den 100000000 speed 106 lower_bound 132409861/20000000 ceil 7

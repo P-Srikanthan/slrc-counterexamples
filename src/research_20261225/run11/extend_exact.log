@@ -1,6 +1,0 @@
-extension seeds 5
-73 260164002 26 {'open_target_cover': False, 'closed_target_cover': True, 'intervals': 5569, 'threshold': '1/74', 'falsification_time': '43841/7637688', 'distance_at_time': '1/74', 'exact_equality': True}
-73 260164002 26 {'open_target_cover': False, 'closed_target_cover': True, 'intervals': 5497, 'threshold': '1/74', 'falsification_time': '22943/4069260', 'distance_at_time': '1/74', 'exact_equality': True}
-73 260164003 26 {'open_target_cover': False, 'closed_target_cover': True, 'intervals': 5497, 'threshold': '1/74', 'falsification_time': '22943/4069260', 'distance_at_time': '1/74', 'exact_equality': True}
-73 260164002 26 {'open_target_cover': False, 'closed_target_cover': True, 'intervals': 5641, 'threshold': '1/74', 'falsification_time': '85637/14774544', 'distance_at_time': '1/74', 'exact_equality': True}
-73 260164003 26 {'open_target_cover': False, 'closed_target_cover': True, 'intervals': 5641, 'threshold': '1/74', 'falsification_time': '85637/14774544', 'distance_at_time': '1/74', 'exact_equality': True}
