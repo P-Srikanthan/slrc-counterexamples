@@ -1,1 +1,0 @@
-{"gap_fixtures": [{"v": [1, 2], "s": ["0", "0"], "tau": "1/3", "complement": [["1/3", "1/3"], ["2/3", "2/3"]]}, {"v": [1], "s": ["0"], "tau": "1/4", "complement": [["1/4", "3/4"]]}, {"v": [1], "s": ["1/2"], "tau": "1/4", "complement": [["0", "1/4"], ["3/4", "1"]]}], "strict_arc_fixtures": 2, "exact_phase_mask_fixtures": 7, "status": "PASS"}

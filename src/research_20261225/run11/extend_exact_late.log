@@ -1,3 +1,0 @@
-extension seeds 2
-89 260164012 26 {'open_target_cover': False, 'closed_target_cover': True, 'intervals': 8073, 'threshold': '1/90', 'falsification_time': '28429193/1795628400', 'distance_at_time': '1/90', 'exact_equality': True}
-89 260164013 26 {'open_target_cover': False, 'closed_target_cover': True, 'intervals': 8073, 'threshold': '1/90', 'falsification_time': '28429193/1795628400', 'distance_at_time': '1/90', 'exact_equality': True}

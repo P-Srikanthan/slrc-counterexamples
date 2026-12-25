@@ -1,8 +1,0 @@
-{"n": 65, "seed_family": "partial_260126400", "tested_speed_phase_families": 29055, "approx_feasible": 0, "closest": {"removed": 64, "added": 512, "phase_slack": -0.6423724624275451, "gaps": 95}, "certificates": []}
-{"n": 65, "seed_family": "partial_260126402", "tested_speed_phase_families": 29055, "approx_feasible": 0, "closest": {"removed": 36, "added": 198, "phase_slack": -0.7100815910266363, "gaps": 71}, "certificates": []}
-{"n": 65, "seed_family": "partial_260126404", "tested_speed_phase_families": 29055, "approx_feasible": 0, "closest": {"removed": 64, "added": 384, "phase_slack": -0.6902342535968273, "gaps": 108}, "certificates": []}
-{"n": 65, "seed_family": "partial_260126401", "tested_speed_phase_families": 29055, "approx_feasible": 0, "closest": {"removed": 88, "added": 264, "phase_slack": -0.778295726287439, "gaps": 100}, "certificates": []}
-{"n": 65, "seed_family": "partial_260126405", "tested_speed_phase_families": 29120, "approx_feasible": 0, "closest": {"removed": 128, "added": 512, "phase_slack": -0.7081909528194501, "gaps": 136}, "certificates": []}
-{"n": 65, "seed_family": "partial_260126403", "tested_speed_phase_families": 29055, "approx_feasible": 0, "closest": {"removed": 60, "added": 480, "phase_slack": -0.7883446927080513, "gaps": 92}, "certificates": []}
-{"n": 65, "seed_family": "partial_260126408", "tested_speed_phase_families": 29055, "approx_feasible": 0, "closest": {"removed": 60, "added": 330, "phase_slack": -0.39593818297902317, "gaps": 73}, "certificates": []}
-{"n": 65, "seed_family": "partial_260126413", "tested_speed_phase_families": 29120, "approx_feasible": 0, "closest": {"removed": 36, "added": 402, "phase_slack": -0.7092768826214524, "gaps": 75}, "certificates": []}

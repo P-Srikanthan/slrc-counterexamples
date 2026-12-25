@@ -1,3 +1,0 @@
-PASS 100 fixtures each for two-phase, three-phase, open masks vs brute rational endpoint/midpoint enumeration
-pair_cegar PASS relaxed-radius positive controls 36
-triple_cegar PASS relaxed-radius positive controls 26
