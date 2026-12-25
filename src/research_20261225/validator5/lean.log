@@ -1,0 +1,4 @@
+/bin/bash: line 2: lean: command not found
+lean_version_exit=127
+/bin/bash: line 2: lean: command not found
+baseline_lean_exit=127

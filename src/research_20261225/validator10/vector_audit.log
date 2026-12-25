@@ -1,0 +1,7 @@
+unique radius records 287 aliases 347
+50 / 287
+100 / 287
+150 / 287
+200 / 287
+250 / 287
+{"submitted_distinct": 287, "new_records": 285, "prior_aliases": 2, "unique_trial_phase_vectors": 285, "new_phase_vectors": 285, "phase_status_counts": {"REJECT-positive-gap": 281, "REJECT-exact-equality": 4}, "all_screen_rows_verified": 285, "all_best_rows_verified": 26, "smallest_gap": {"n": 86, "id": "34461f7f0f222da55e92c50b6647d401ee3ef06cc9f11b352abaaef1e9039807", "threshold": "1/87", "open_interval": ["2306162790697/5220000000000", "6611/14964"], "width": "1/7740000000000", "witness_t": "198329999999971/448920000000000", "point_distance": "86000000029/7482000000000"}, "confirmed_target_dimensions": [43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 63, 64, 65, 66, 67, 79, 80, 81, 82, 83, 84], "cumulative_target_records": 2453, "cumulative_target_status_counts": {"REJECT": 2305, "PASS-exact": 148}, "eligible_chains": [], "repository_non_strict_failure_witnesses": 281}

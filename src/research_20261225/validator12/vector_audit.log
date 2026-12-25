@@ -1,0 +1,16 @@
+unique radius records 747 aliases 805
+50 / 747
+100 / 747
+150 / 747
+200 / 747
+250 / 747
+300 / 747
+350 / 747
+400 / 747
+450 / 747
+500 / 747
+550 / 747
+600 / 747
+650 / 747
+700 / 747
+{"submitted_distinct": 747, "new_records": 745, "prior_aliases": 2, "unique_trial_phase_vectors": 680, "new_phase_vectors": 680, "phase_status_counts": {"REJECT-exact-equality": 63, "REJECT-positive-gap": 617}, "radius_status_counts": {"REJECT-exact-equality": 126, "REJECT-positive-gap": 619}, "all_screen_rows_verified": 682, "all_best_rows_verified": 22, "smallest_gap": {"n": 62, "id": "dccbc396d9d7d01779fdbdd0aa007dbf52d1ebeb684f8f24456bef9b64f94588", "threshold": "1/63", "open_interval": ["1891432829593/3906000000000", "976223395919/2016000000000"], "width": "1/62496000000000", "witness_t": "20175283515659/41664000000000", "point_distance": "10666666667/672000000000"}, "confirmed_target_dimensions": [43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 63, 64, 65, 66, 67, 79, 80, 81, 82, 83, 84], "cumulative_target_records": 3647, "cumulative_target_status_counts": {"REJECT": 3499, "PASS-exact": 148}, "eligible_chains": [], "repository_non_strict_failure_witnesses": 619}

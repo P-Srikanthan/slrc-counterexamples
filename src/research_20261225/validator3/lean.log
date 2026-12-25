@@ -1,0 +1,6 @@
+Wrote /workspace/scratch/cb46fd40d8ba/validator3/lean_build/lean/SLRC_Verified.lean (1574092 bytes, 5 certificates)
+generation_exit=0
+/bin/bash: line 14: lean: command not found
+lean_exit=127
+/bin/bash: line 15: lean: command not found
+baseline_lean_exit=127

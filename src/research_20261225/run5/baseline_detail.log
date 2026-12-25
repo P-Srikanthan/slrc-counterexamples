@@ -1,0 +1,5 @@
+n41 reported 119/5000 exact gamma 3801/160000 attained at 237889/1440000 threshold n42 1/43 threshold n43 1/44
+chain 22 23 31 shift 0
+PASS-exact 23 26/625 1/15000 155
+chain 25 26 37 shift 0
+PASS-exact 26 37/1000 1/27000 182

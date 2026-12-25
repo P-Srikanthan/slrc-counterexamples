@@ -1,0 +1,8 @@
+{"n": 43, "N": 44, "vars": 396, "coverage_rows": 7658, "status": 1, "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)", "delta_num": 1, "delta_den": 45}
+{"n": 44, "N": 45, "vars": 408, "coverage_rows": 7775, "status": 1, "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)", "delta_num": 1, "delta_den": 46}
+{"n": 48, "N": 49, "vars": 432, "coverage_rows": 8657, "status": 1, "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)", "delta_num": 1, "delta_den": 50}
+{"n": 60, "N": 61, "vars": 504, "coverage_rows": 11128, "status": 1, "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)", "delta_num": 1, "delta_den": 62}
+{"n": 72, "N": 73, "vars": 576, "coverage_rows": 14808, "status": 1, "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)", "delta_num": 1, "delta_den": 74}
+{"n": 84, "N": 85, "vars": 648, "coverage_rows": 18725, "status": 1, "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)", "delta_num": 1, "delta_den": 86}
+{"n": 90, "N": 91, "vars": 684, "coverage_rows": 20524, "status": 1, "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)", "delta_num": 1, "delta_den": 92}
+{"n": 94, "N": 95, "vars": 708, "coverage_rows": 22217, "status": 1, "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)", "delta_num": 1, "delta_den": 96}

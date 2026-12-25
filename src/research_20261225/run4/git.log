@@ -1,0 +1,2 @@
+fatal: unable to access 'https://github.com/P-Srikanthan/slrc-counterexamples/': SSL certificate problem: self-signed certificate in certificate chain
+git_exit=128

@@ -1,0 +1,17 @@
+{'fixtures': 100, 'pair_triple_and_open_weighted_window_brute_force': 'PASS'}
+DUAL 62 PASS-exact-bound 100 99999998 100000000 6
+DUAL 61 PASS-exact-bound 88 99999999 100000000 5
+DUAL 59 PASS-exact-bound 128 99999998 100000000 6
+DUAL 69 PASS-exact-bound 93 99999999 100000000 6
+DUAL 71 PASS-exact-bound 143 99999998 100000000 7
+DUAL 86 PASS-exact-bound 160 99999998 100000000 7
+DUAL 87 PASS-exact-bound 180 99999998 100000000 7
+DUAL 85 PASS-exact-bound 151 99999998 100000000 8
+DUAL 88 PASS-exact-bound 209 99999998 100000000 7
+NEIGHBORHOOD 10 / 62 infeasible 1500
+NEIGHBORHOOD 20 / 62 infeasible 3000
+NEIGHBORHOOD 30 / 62 infeasible 4500
+NEIGHBORHOOD 40 / 62 infeasible 5800
+NEIGHBORHOOD 50 / 62 infeasible 6800
+NEIGHBORHOOD 60 / 62 infeasible 7800
+{'dual_pass': 9, 'speed_cap_checks': 5344, 'neighborhood_jobs': 62, 'exact_pair_checked': 5400, 'exact_triple_checked': 2600, 'infeasible': 8000, 'contradictions': 0}

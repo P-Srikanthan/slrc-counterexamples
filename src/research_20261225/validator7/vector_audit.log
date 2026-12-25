@@ -1,0 +1,17 @@
+unique radius records 758 aliases 810
+50 / 758
+100 / 758
+150 / 758
+200 / 758
+250 / 758
+300 / 758
+350 / 758
+400 / 758
+450 / 758
+500 / 758
+550 / 758
+600 / 758
+650 / 758
+700 / 758
+750 / 758
+{"submitted_distinct": 758, "new_records": 756, "prior_aliases": 2, "unique_trial_phase_vectors": 756, "new_phase_vectors": 756, "phase_status_counts": {"REJECT-positive-gap": 756}, "all_screen_rows_verified": 756, "all_best_rows_verified": 26, "smallest_gap": {"n": 71, "id": "80ee8cf0e3d54ea3fc6adfe8e5cae64f5c3e281307f519e8289e23eba69cead1", "threshold": "1/72", "open_interval": ["7213803937/154800000000", "26842061161/576000000000"], "width": "1/8256000000000", "witness_t": "2308417259843/49536000000000", "point_distance": "10750000003/774000000000"}, "confirmed_target_dimensions": [43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 63, 64, 65, 66, 67, 79, 80, 81, 82, 83, 84], "cumulative_target_records": 2168, "cumulative_target_status_counts": {"REJECT": 2020, "PASS-exact": 148}, "eligible_chains": [], "repository_non_strict_failure_witnesses": 756}

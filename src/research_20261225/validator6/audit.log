@@ -1,0 +1,13 @@
+unique normalized radius records 252 aliases 399
+25 / 252
+50 / 252
+75 / 252
+100 / 252
+125 / 252
+150 / 252
+175 / 252
+200 / 252
+225 / 252
+250 / 252
+cycle and pair checks 156 9
+{"submitted_distinct": 252, "new_records": 250, "prior_aliases": 2, "unique_trial_phase_vectors": 250, "phase_status_counts": {"REJECT-positive-gap": 216, "REJECT-exact-equality": 34}, "equality_dimensions": [59, 61, 62, 69, 71, 85, 86, 87, 88], "equality_count_by_n": {"59": 4, "61": 4, "62": 4, "69": 2, "71": 4, "85": 4, "86": 4, "87": 4, "88": 4}, "all_screen_rows_verified": 302, "all_best_rows_verified": 26, "cycle_bounds_verified": 156, "threshold_equal_cycle_bounds": 56, "disjoint_pair_counts": {"59": 8, "61": 10, "62": 9, "69": 7, "71": 12, "85": 14, "86": 16, "87": 20, "88": 30}, "smallest_gap": {"n": 87, "id": "27db2f4ed75cc51c59da4667eaab27ebc8129df34f61d47486fdffb56069231a", "threshold": "1/88", "open_interval": ["308076337221/1298000000000", "1044326566851/4400000000000"], "width": "9/259600000000000", "witness_t": "123230534888409/519200000000000", "point_distance": "50000000009/4400000000000"}, "confirmed_target_dimensions": [43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 63, 64, 65, 66, 67, 79, 80, 81, 82, 83, 84], "cumulative_target_records": 1412, "cumulative_target_status_counts": {"REJECT": 1264, "PASS-exact": 148}, "eligible_chains": []}

@@ -1,4 +1,4 @@
-"""Exact peak detection, trust-region Exact-SLP polishing, and rational snapping."""
+"""Exact peak detection, trust-region Exact-SLP polishing, and rational snapping.
   - Goal A: Close the ENTIRE open gap n in [18, 94] with exact rational certificates!
   - Goal B: Beat Blanco-Criado-Santos Table 2 records for n in [6, 15]!
 """

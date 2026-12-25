@@ -1,0 +1,11 @@
+unique radius records 451 aliases 577
+50 / 451
+100 / 451
+150 / 451
+200 / 451
+250 / 451
+300 / 451
+350 / 451
+400 / 451
+450 / 451
+{"submitted_distinct": 451, "new_records": 449, "prior_aliases": 2, "unique_trial_phase_vectors": 449, "new_phase_vectors": 449, "phase_status_counts": {"REJECT-positive-gap": 409, "REJECT-exact-equality": 40}, "all_screen_rows_verified": 472, "all_best_rows_verified": 26, "smallest_gap": {"n": 85, "id": "c0c934195a8d661a365163a5f66d6ad8532840da1ff71865a4d4b3c5e2ee8884", "threshold": "1/86", "open_interval": ["2329557840647/6020000000000", "5657497613/14620000000"], "width": "1/102340000000000", "witness_t": "79204966581999/204680000000000", "point_distance": "70000000001/6020000000000"}, "confirmed_target_dimensions": [43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 63, 64, 65, 66, 67, 79, 80, 81, 82, 83, 84], "cumulative_target_records": 2902, "cumulative_target_status_counts": {"REJECT": 2754, "PASS-exact": 148}, "eligible_chains": [], "repository_non_strict_failure_witnesses": 409}

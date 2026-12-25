@@ -1,0 +1,8 @@
+baseline PASS 22 records 24 dimensions
+pending distinct 130 aliases 206
+25 / 130 {'REJECT': 25}
+50 / 130 {'REJECT': 50}
+75 / 130 {'REJECT': 75}
+100 / 130 {'REJECT': 100}
+125 / 130 {'REJECT': 125}
+SUMMARY {'submitted_distinct': 130, 'submitted_aliases': 206, 'already_audited': 3, 'new_distinct': 127, 'current_target_count': 128, 'current_target_status_counts': {'REJECT': 127, 'PASS-exact': 1}, 'new_target_count': 127, 'new_target_status_counts': {'REJECT': 127}, 'claimed_strict_count': 0, 'claimed_strict_status_counts': {}, 'target_configuration_rejections': {'strict counterexample falsified at conjecture threshold': 127}, 'derived_strict_count': 0, 'confirmed_target_dimensions': [43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 63, 64, 65, 66, 67, 79, 80, 81, 82, 83, 84], 'cumulative_target_records': 1162, 'cumulative_target_status_counts': {'REJECT': 1014, 'PASS-exact': 148}, 'invalid_input_count': 0, 'source_id_issues': 0, 'coverage_claim_disagreements': 0, 'claimed_strict_errors': 0, 'bad_gamma_point_claims': 0, 'solver_screen_time_rechecks': 127, 'solver_screen_time_errors': 0, 'solver_best_time_rechecks': 26, 'solver_best_time_errors': 0}

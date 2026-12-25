@@ -1,0 +1,12 @@
+baseline PASS 22 records 24 dimensions
+pending distinct 226 aliases 366
+25 / 226 {'PASS-exact': 19, 'REJECT': 6}
+50 / 226 {'PASS-exact': 19, 'REJECT': 31}
+75 / 226 {'PASS-exact': 19, 'REJECT': 56}
+100 / 226 {'PASS-exact': 19, 'REJECT': 81}
+125 / 226 {'PASS-exact': 19, 'REJECT': 106}
+150 / 226 {'PASS-exact': 19, 'REJECT': 131}
+175 / 226 {'PASS-exact': 19, 'REJECT': 156}
+200 / 226 {'PASS-exact': 19, 'REJECT': 181}
+225 / 226 {'PASS-exact': 38, 'REJECT': 187}
+SUMMARY {'submitted_distinct': 226, 'submitted_aliases': 366, 'already_audited': 2, 'new_distinct': 224, 'current_target_count': 224, 'current_target_status_counts': {'PASS-exact': 37, 'REJECT': 187}, 'new_target_count': 224, 'new_target_status_counts': {'PASS-exact': 37, 'REJECT': 187}, 'claimed_strict_count': 19, 'claimed_strict_status_counts': {'PASS-exact': 19}, 'target_configuration_rejections': {'strict counterexample falsified at conjecture threshold': 187}, 'derived_strict_count': 0, 'confirmed_target_dimensions': [43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 63, 64, 65, 66, 67, 79, 80, 81, 82, 83, 84], 'cumulative_target_records': 1035, 'cumulative_target_status_counts': {'REJECT': 887, 'PASS-exact': 148}, 'invalid_input_count': 0, 'source_id_issues': 0, 'coverage_claim_disagreements': 0, 'claimed_strict_errors': 0, 'bad_gamma_point_claims': 0}

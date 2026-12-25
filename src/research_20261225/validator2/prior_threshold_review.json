@@ -1,0 +1,586 @@
+[
+  {
+    "id": "0012fa08adf8d4a26302c8720e9413a6e029d681f037d89e37daeda99cf5269d",
+    "n": 49,
+    "status": "exact threshold equality",
+    "threshold": "1/50",
+    "witness_t": "3/100",
+    "distance": "1/50"
+  },
+  {
+    "id": "29bf2c38289b5ddec8c2fe24d2d7d03099fde9d6620d6245214287418d7c4071",
+    "n": 51,
+    "status": "exact threshold equality",
+    "threshold": "1/52",
+    "witness_t": "1/104",
+    "distance": "1/52"
+  },
+  {
+    "id": "d4785a612270f0ed9798ede31829202ff1cc820e10b7d888d1d674b47335240e",
+    "n": 53,
+    "status": "exact threshold equality",
+    "threshold": "1/54",
+    "witness_t": "1/108",
+    "distance": "1/54"
+  },
+  {
+    "id": "bfa61c38530e41e8af5af17b45f7a20943d7dd6eed2dc3f924872a295e6ac598",
+    "n": 55,
+    "status": "exact threshold equality",
+    "threshold": "1/56",
+    "witness_t": "1/112",
+    "distance": "1/56"
+  },
+  {
+    "id": "9780aede5d7bfdeb6911392801c2a8a44ea2535855309a50344579aa31076824",
+    "n": 56,
+    "status": "exact threshold equality",
+    "threshold": "1/57",
+    "witness_t": "1/114",
+    "distance": "1/57"
+  },
+  {
+    "id": "e56157bdd48c23bb2c3f309e503b007984c2df88262564c192d1ad9a46e42f00",
+    "n": 57,
+    "status": "exact threshold equality",
+    "threshold": "1/58",
+    "witness_t": "1/116",
+    "distance": "1/58"
+  },
+  {
+    "id": "67bc3213df4fb5e1b2d50c2a23518c89c10a450c5aaad9f8a2e74528c9b57e78",
+    "n": 59,
+    "status": "exact threshold equality",
+    "threshold": "1/60",
+    "witness_t": "1/120",
+    "distance": "1/60"
+  },
+  {
+    "id": "9ba0cefd072c9743719709c77aa480d0777d91115449c41158887da75d7687a4",
+    "n": 61,
+    "status": "exact threshold equality",
+    "threshold": "1/62",
+    "witness_t": "1/124",
+    "distance": "1/62"
+  },
+  {
+    "id": "0542a8b3a223a2c352324bb62056e2979af9c2d06014615571332a3faac7b02e",
+    "n": 62,
+    "status": "exact threshold equality",
+    "threshold": "1/63",
+    "witness_t": "1/126",
+    "distance": "1/63"
+  },
+  {
+    "id": "ba7515a2c650b8cc2fcb20ef3be8e2ee96be35af49cbbc69b3d99a7adab5f411",
+    "n": 63,
+    "status": "exact threshold equality",
+    "threshold": "1/64",
+    "witness_t": "1/128",
+    "distance": "1/64"
+  },
+  {
+    "id": "7160a9efcd46a38831766c6f66a228cc424d9e84f2d59e91d67913668c44201f",
+    "n": 65,
+    "status": "exact threshold equality",
+    "threshold": "1/66",
+    "witness_t": "1/132",
+    "distance": "1/66"
+  },
+  {
+    "id": "98c07043e3a167b1181ff2ed9321a8c7149567992c44764419b53c212c45e740",
+    "n": 67,
+    "status": "exact threshold equality",
+    "threshold": "1/68",
+    "witness_t": "1/136",
+    "distance": "1/68"
+  },
+  {
+    "id": "66c835eeb61aebfc0fe3fdfa262d974cf245e7a0f1fade8a29216ff1c14c7b96",
+    "n": 68,
+    "status": "exact threshold equality",
+    "threshold": "1/69",
+    "witness_t": "1/138",
+    "distance": "1/69"
+  },
+  {
+    "id": "c6443916d0d0edd6db932edfc0bb83bd90acf5db541e02c70d808cb2060bdd9f",
+    "n": 69,
+    "status": "exact threshold equality",
+    "threshold": "1/70",
+    "witness_t": "1/140",
+    "distance": "1/70"
+  },
+  {
+    "id": "97915547ab10cb353d1fc3111109782f3c475fb12b11a7d64fcd7ee94641f636",
+    "n": 71,
+    "status": "exact threshold equality",
+    "threshold": "1/72",
+    "witness_t": "1/144",
+    "distance": "1/72"
+  },
+  {
+    "id": "0a99fbf2ae38fa9b0d24e1447b4cf057864b004638cb6149548ac49e9d710ca5",
+    "n": 73,
+    "status": "exact threshold equality",
+    "threshold": "1/74",
+    "witness_t": "1/148",
+    "distance": "1/74"
+  },
+  {
+    "id": "33fdff88cf77501410c957e92276b608332046b37b3bbee0a7345ff56682311b",
+    "n": 75,
+    "status": "exact threshold equality",
+    "threshold": "1/76",
+    "witness_t": "1/152",
+    "distance": "1/76"
+  },
+  {
+    "id": "b12ac3cfa12672ab06b1babeaac1fb4338422224c2825de4181b87b987e7a04c",
+    "n": 77,
+    "status": "exact threshold equality",
+    "threshold": "1/78",
+    "witness_t": "1/156",
+    "distance": "1/78"
+  },
+  {
+    "id": "f9ecd8e3008a1230d829ea50ea9253aeb4d6e17a3dde7831c448702eedc7989a",
+    "n": 79,
+    "status": "exact threshold equality",
+    "threshold": "1/80",
+    "witness_t": "1/160",
+    "distance": "1/80"
+  },
+  {
+    "id": "d0e76d54794b8940911323fab7d0b3a755d22de4153e3fcf4f299f5f1d8613c1",
+    "n": 81,
+    "status": "exact threshold equality",
+    "threshold": "1/82",
+    "witness_t": "1/164",
+    "distance": "1/82"
+  },
+  {
+    "id": "9ff9cc760d00f4a06fb93e41fd795ef115f41d87e15c5037348f1e9a551c1680",
+    "n": 83,
+    "status": "exact threshold equality",
+    "threshold": "1/84",
+    "witness_t": "1/168",
+    "distance": "1/84"
+  },
+  {
+    "id": "4f542f60caf4b1bdb35c3889b621eb16d500ea89c69a6c5b4d0f5b43060cc76f",
+    "n": 85,
+    "status": "exact threshold equality",
+    "threshold": "1/86",
+    "witness_t": "1/172",
+    "distance": "1/86"
+  },
+  {
+    "id": "5b081ca2346b773f0ed4e5cb2f64ffde0e9872e8e1bdcf3599abb48e1ff830f0",
+    "n": 87,
+    "status": "exact threshold equality",
+    "threshold": "1/88",
+    "witness_t": "1/176",
+    "distance": "1/88"
+  },
+  {
+    "id": "5976c92393a1dd9da40b6c09cc2085f8e7614790e33c7508bb5e82df73ef3b87",
+    "n": 89,
+    "status": "exact threshold equality",
+    "threshold": "1/90",
+    "witness_t": "1/180",
+    "distance": "1/90"
+  },
+  {
+    "id": "4dad316b777717f0703fdb34aa6ec5a888460f09b684001f4309090581e0e1bc",
+    "n": 91,
+    "status": "exact threshold equality",
+    "threshold": "1/92",
+    "witness_t": "1/184",
+    "distance": "1/92"
+  },
+  {
+    "id": "7330a3342d9237a6a6b3156e3077dd976fa67119052601710631083402f91a98",
+    "n": 93,
+    "status": "exact threshold equality",
+    "threshold": "1/94",
+    "witness_t": "1/188",
+    "distance": "1/94"
+  },
+  {
+    "id": "0c2b86fbecc2852339ae304e829ccb393b72031ab467fb5683e9dd99b14fbbc2",
+    "n": 48,
+    "status": "exact threshold equality",
+    "threshold": "1/49",
+    "witness_t": "3/98",
+    "distance": "1/49"
+  },
+  {
+    "id": "ab418251e77fa342b77f0b0ac4c00c83aa558346fb890f145e514ba193b5060e",
+    "n": 49,
+    "status": "exact threshold equality",
+    "threshold": "1/50",
+    "witness_t": "3/100",
+    "distance": "1/50"
+  },
+  {
+    "id": "1d7c87ea27ab182dd47460aeb0f0e4d91ebca89680b129cc290189204ca49f5d",
+    "n": 50,
+    "status": "exact threshold equality",
+    "threshold": "1/51",
+    "witness_t": "1/102",
+    "distance": "1/51"
+  },
+  {
+    "id": "4c65c653df958c2d80350d573e052ce7d1b97f220c0f23925f9efb9445e573cf",
+    "n": 51,
+    "status": "exact threshold equality",
+    "threshold": "1/52",
+    "witness_t": "1/104",
+    "distance": "1/52"
+  },
+  {
+    "id": "45d1a51311710dad0f062c1e81d64a280f98a4eaae1c3d4ad16064daed498250",
+    "n": 52,
+    "status": "exact threshold equality",
+    "threshold": "1/53",
+    "witness_t": "1/106",
+    "distance": "1/53"
+  },
+  {
+    "id": "cf93f0b5619634cf93ae99ad98ac627575343629497778523098c679f4640217",
+    "n": 53,
+    "status": "exact threshold equality",
+    "threshold": "1/54",
+    "witness_t": "1/108",
+    "distance": "1/54"
+  },
+  {
+    "id": "17c06066b4ddd3a74499a3030c375ad5f032613bc88ce07e93a6f7cadf412113",
+    "n": 54,
+    "status": "exact threshold equality",
+    "threshold": "1/55",
+    "witness_t": "1/110",
+    "distance": "1/55"
+  },
+  {
+    "id": "8e2280afcca35d25f2ba2151371fcc64d7b42a3c8775abf9b1a27dfbea10f9b9",
+    "n": 55,
+    "status": "exact threshold equality",
+    "threshold": "1/56",
+    "witness_t": "1/112",
+    "distance": "1/56"
+  },
+  {
+    "id": "342346f2679dd361edd7b7724cb702a230d06e7d96afadb13636b498b119221d",
+    "n": 56,
+    "status": "exact threshold equality",
+    "threshold": "1/57",
+    "witness_t": "1/114",
+    "distance": "1/57"
+  },
+  {
+    "id": "7d98e2c3e962452dc846e39151ca4d371d8dc67cfde1d6cbb8128027d82d9c8b",
+    "n": 57,
+    "status": "exact threshold equality",
+    "threshold": "1/58",
+    "witness_t": "1/116",
+    "distance": "1/58"
+  },
+  {
+    "id": "b329509ce484153fe63cc7c9e322e75fb95ae7052c0a59b6812655bd30020bb7",
+    "n": 58,
+    "status": "exact threshold equality",
+    "threshold": "1/59",
+    "witness_t": "1/118",
+    "distance": "1/59"
+  },
+  {
+    "id": "9a6dea7fe31ac9f89c55c398e2481b8d115caa769b4f935ba641fba088f124c7",
+    "n": 59,
+    "status": "exact threshold equality",
+    "threshold": "1/60",
+    "witness_t": "1/120",
+    "distance": "1/60"
+  },
+  {
+    "id": "8c77f5b67d3ae53492a438a1e5e8fea4d84ac1008ae3182f19fe1838e3dcadc3",
+    "n": 60,
+    "status": "exact threshold equality",
+    "threshold": "1/61",
+    "witness_t": "1/122",
+    "distance": "1/61"
+  },
+  {
+    "id": "9a6664ab502005ed0926a8cf1977b8b4e0f230013a5de046e0589b7275ce8616",
+    "n": 61,
+    "status": "exact threshold equality",
+    "threshold": "1/62",
+    "witness_t": "1/124",
+    "distance": "1/62"
+  },
+  {
+    "id": "014b1845fc7c824fcff8354b61f697cb4497a4e1adcbb2f2b6cc88a988303802",
+    "n": 62,
+    "status": "exact threshold equality",
+    "threshold": "1/63",
+    "witness_t": "1/126",
+    "distance": "1/63"
+  },
+  {
+    "id": "c8e9b7e24bad0eb7c8fe87fa53f76bf3d82b01439744b57d9df8807f60b3dd31",
+    "n": 63,
+    "status": "exact threshold equality",
+    "threshold": "1/64",
+    "witness_t": "1/128",
+    "distance": "1/64"
+  },
+  {
+    "id": "fae6e6500e39c038557056bfa8bbd005a544dcb8d2dbb06a2de5f436ce71a33b",
+    "n": 64,
+    "status": "exact threshold equality",
+    "threshold": "1/65",
+    "witness_t": "1/130",
+    "distance": "1/65"
+  },
+  {
+    "id": "30ab5f0763b485cfb5a5c86ff309e799033c26df9508fa14128b0658110a27a5",
+    "n": 65,
+    "status": "exact threshold equality",
+    "threshold": "1/66",
+    "witness_t": "1/132",
+    "distance": "1/66"
+  },
+  {
+    "id": "3880f90253ebb96da1b4a48af5b542be8af27d2db2f13331404ae8cd80a0290a",
+    "n": 66,
+    "status": "exact threshold equality",
+    "threshold": "1/67",
+    "witness_t": "1/134",
+    "distance": "1/67"
+  },
+  {
+    "id": "e2c0f55dd2bdd9db4acc86feb224eccee31cd1e89d325a40df182b5c6d69da40",
+    "n": 67,
+    "status": "exact threshold equality",
+    "threshold": "1/68",
+    "witness_t": "1/136",
+    "distance": "1/68"
+  },
+  {
+    "id": "e1418dbdd6d1b3f026a97365be0cd2a8dd7f63e4342c920017acf53d9bdc2391",
+    "n": 68,
+    "status": "exact threshold equality",
+    "threshold": "1/69",
+    "witness_t": "1/138",
+    "distance": "1/69"
+  },
+  {
+    "id": "12c1110083ffa6886ae20a093c6bed731126d3d1d08f96023608d2881024ffe6",
+    "n": 69,
+    "status": "exact threshold equality",
+    "threshold": "1/70",
+    "witness_t": "1/140",
+    "distance": "1/70"
+  },
+  {
+    "id": "59d1bebf012a6f9aa9c7bf4bd89ee6c7700c137e11a22094fd953c0ea28b7f47",
+    "n": 70,
+    "status": "exact threshold equality",
+    "threshold": "1/71",
+    "witness_t": "1/142",
+    "distance": "1/71"
+  },
+  {
+    "id": "468ecee5e8a56269bacefc8891c548ac1dfc8f6de15828410833b5cf9229296f",
+    "n": 71,
+    "status": "exact threshold equality",
+    "threshold": "1/72",
+    "witness_t": "1/144",
+    "distance": "1/72"
+  },
+  {
+    "id": "fd260a4789c8dda8ce280c0ca1e8532de5a0425f6ced3e540bf25f989e2589d2",
+    "n": 72,
+    "status": "exact threshold equality",
+    "threshold": "1/73",
+    "witness_t": "1/146",
+    "distance": "1/73"
+  },
+  {
+    "id": "d5ee00a8897c3c4f3132a6f1f30f34b75b55783335fcc8bc0d557745aee0ac11",
+    "n": 73,
+    "status": "exact threshold equality",
+    "threshold": "1/74",
+    "witness_t": "1/148",
+    "distance": "1/74"
+  },
+  {
+    "id": "f1d4d10b05102372bee8bebc3658996ebf81b9dfc8e8426e3fb3b9423425cdee",
+    "n": 74,
+    "status": "exact threshold equality",
+    "threshold": "1/75",
+    "witness_t": "1/150",
+    "distance": "1/75"
+  },
+  {
+    "id": "5d3b7875a24706680b6b0761006fadd639c9b270f1ffc5fdaa892a7ad188bed4",
+    "n": 75,
+    "status": "exact threshold equality",
+    "threshold": "1/76",
+    "witness_t": "1/152",
+    "distance": "1/76"
+  },
+  {
+    "id": "70f22f6257e4d0c966087ac281d707b1a0216e94b601462b5687fde2784b92ae",
+    "n": 76,
+    "status": "exact threshold equality",
+    "threshold": "1/77",
+    "witness_t": "1/154",
+    "distance": "1/77"
+  },
+  {
+    "id": "b1ece2d4720134047e029556067eb57ffdf7221b5f144555fd38330af0fc7756",
+    "n": 77,
+    "status": "exact threshold equality",
+    "threshold": "1/78",
+    "witness_t": "1/156",
+    "distance": "1/78"
+  },
+  {
+    "id": "de9564d79bc677e37e86a8a91007107f8ac62b5c1c60306f9863bf7c22705ccc",
+    "n": 78,
+    "status": "exact threshold equality",
+    "threshold": "1/79",
+    "witness_t": "1/158",
+    "distance": "1/79"
+  },
+  {
+    "id": "584d050a7053de512dda5cd9ddf9142e79bba1f1b13ba02e1f1a18b6cef1bc6d",
+    "n": 79,
+    "status": "exact threshold equality",
+    "threshold": "1/80",
+    "witness_t": "1/160",
+    "distance": "1/80"
+  },
+  {
+    "id": "f4176fb3c70785f1d8e2133e3b043f33bae21735f0aa6d5736a6f06d2b017bb9",
+    "n": 80,
+    "status": "exact threshold equality",
+    "threshold": "1/81",
+    "witness_t": "1/162",
+    "distance": "1/81"
+  },
+  {
+    "id": "44f0f8976749308efb52076e4829a415355e5caa942077b787fc36042093427b",
+    "n": 81,
+    "status": "exact threshold equality",
+    "threshold": "1/82",
+    "witness_t": "1/164",
+    "distance": "1/82"
+  },
+  {
+    "id": "d05e0a37989ad7bfac15039a146e649c4ca3512cdfeffee286a1e63575d92dc3",
+    "n": 82,
+    "status": "exact threshold equality",
+    "threshold": "1/83",
+    "witness_t": "1/166",
+    "distance": "1/83"
+  },
+  {
+    "id": "93d9dd4d4df1d13880426863e56972f3e1c1390d0012b9eb21a7e11ef00fa32e",
+    "n": 83,
+    "status": "exact threshold equality",
+    "threshold": "1/84",
+    "witness_t": "1/168",
+    "distance": "1/84"
+  },
+  {
+    "id": "337bd9b882af8ad6828fae15e952da4be74794d50db60262c50dd7cbb51a81a9",
+    "n": 84,
+    "status": "exact threshold equality",
+    "threshold": "1/85",
+    "witness_t": "1/170",
+    "distance": "1/85"
+  },
+  {
+    "id": "1c886e5ed3e3b0e358906f23e24a0f758fb8bd5b80d76fa85f5cd4d64435c4f3",
+    "n": 85,
+    "status": "exact threshold equality",
+    "threshold": "1/86",
+    "witness_t": "1/172",
+    "distance": "1/86"
+  },
+  {
+    "id": "8d9925378e98097ac6288b789c1684acb7120d65f2271f2bbb1bbafc83018b77",
+    "n": 86,
+    "status": "exact threshold equality",
+    "threshold": "1/87",
+    "witness_t": "1/174",
+    "distance": "1/87"
+  },
+  {
+    "id": "a9b34e0404764ad73e2f05fac1547725e097b504c252823aa26f84cd90cbc4e7",
+    "n": 87,
+    "status": "exact threshold equality",
+    "threshold": "1/88",
+    "witness_t": "1/176",
+    "distance": "1/88"
+  },
+  {
+    "id": "e481130b7e404cc84e06ca4fc3be6fd64e03bade67884e902ab522f7c2960479",
+    "n": 88,
+    "status": "exact threshold equality",
+    "threshold": "1/89",
+    "witness_t": "1/178",
+    "distance": "1/89"
+  },
+  {
+    "id": "2d7d4dbc2f60ec810a4d8a075240d3e915438b9754f3ba2412386fde8cbf1da5",
+    "n": 89,
+    "status": "exact threshold equality",
+    "threshold": "1/90",
+    "witness_t": "1/180",
+    "distance": "1/90"
+  },
+  {
+    "id": "21f49b00cd785a1472902ea275a0a7f22e5410a4c338fdf08b369a0419af9a9a",
+    "n": 90,
+    "status": "exact threshold equality",
+    "threshold": "1/91",
+    "witness_t": "1/182",
+    "distance": "1/91"
+  },
+  {
+    "id": "80660f845ea14600db7557158b5d9b24c98bc88e1e3e95b3576317e5ff4b6375",
+    "n": 91,
+    "status": "exact threshold equality",
+    "threshold": "1/92",
+    "witness_t": "1/184",
+    "distance": "1/92"
+  },
+  {
+    "id": "da4d4eaf81c35d219000ff1c72641eb772dd422f6d7f708a3d95ee9e0ba8e433",
+    "n": 92,
+    "status": "exact threshold equality",
+    "threshold": "1/93",
+    "witness_t": "1/186",
+    "distance": "1/93"
+  },
+  {
+    "id": "d235aafdbb439fd75d7bdc3d503b960ad9c693f70be28d99e60eb0038f2ae1af",
+    "n": 93,
+    "status": "exact threshold equality",
+    "threshold": "1/94",
+    "witness_t": "1/188",
+    "distance": "1/94"
+  },
+  {
+    "id": "62715d8c2d8410d8984ca9ca88965414f90889fc72c4bd88bd267d04573243db",
+    "n": 94,
+    "status": "exact threshold equality",
+    "threshold": "1/95",
+    "witness_t": "1/190",
+    "distance": "1/95"
+  }
+]
