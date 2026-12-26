@@ -293,9 +293,12 @@ def cert_to_lean(
     s: list[Fraction],
     m: int,
     delta: Fraction | None = None,
+    *,
+    compact: bool = False,
 ) -> str:
     """Convert a verified (v, s) counterexample into a Lean 4 Cert + theorem."""
     n = len(v)
+    s = [shift % 1 for shift in s]
     if delta is None:
         g, _ = exact_gamma(v, s)
         delta = g
@@ -310,14 +313,20 @@ def cert_to_lean(
         D = math.lcm(D, si.denominator)
     sNum = [int(si * D) for si in s]
 
-    # Common denominator L of interval endpoints
-    L = 1
-    for iv in ivs:
-        L = math.lcm(L, iv.a.denominator)
-        L = math.lcm(L, iv.b.denominator)
+    if compact:
+        # Clip each interval to its segment of the cover chain and round the
+        # shared endpoints down. The slack pays for a move of at most 1/L.
+        slack = (Fraction(1, m + 1) - delta) / 2
+        L = math.ceil(max(v) / slack)
+        endpoints = [0, *(math.floor(iv.b * L) for iv in ivs[:-1]), L]
+        ivs = [CoverInterval(Fraction(a, L), Fraction(b, L), iv.runner_idx, iv.k)
+               for a, b, iv in zip(endpoints, endpoints[1:], ivs)]
+        delta += slack
+    else:
+        L = math.lcm(*(endpoint.denominator for iv in ivs for endpoint in (iv.a, iv.b)))
 
-    # Check if L is huge; if so, we can slightly relax delta toward 1/(m+1) to keep L tiny!
-    if L > 10**9:
+    # A simpler radius may reduce the common denominator of the unrounded intervals.
+    if not compact and L > 10**9:
         # Pick a clean rational delta_clean strictly between delta and 1/(m+1)
         mid = (delta + Fraction(1, m + 1)) / 2
         delta_clean = mid.limit_denominator(10 * (m + 1))
@@ -326,10 +335,7 @@ def cert_to_lean(
             if cov2:
                 delta = delta_clean
                 ivs = ivs2
-                L = 1
-                for iv in ivs:
-                    L = math.lcm(L, iv.a.denominator)
-                    L = math.lcm(L, iv.b.denominator)
+                L = math.lcm(*(endpoint.denominator for iv in ivs for endpoint in (iv.a, iv.b)))
 
     # Ensure last interval strictly covers [0, 1) (so t in [0, 1) always falls inside an interval)
     p, q = delta.numerator, delta.denominator
@@ -338,6 +344,7 @@ def cert_to_lean(
         A = int(iv.a * L)
         B = int(iv.b * L)
         iv_strs.append(f"    ⟨{A}, {B}, {iv.runner_idx}, {iv.k}⟩")
+    interval_literals = ",\n".join(iv_strs)
 
     body = f"""def {name} : Cert := {{
   name := "{name}"
@@ -350,7 +357,7 @@ def cert_to_lean(
   q := {q}
   L := {L}
   ivs := [
-{",\n".join(iv_strs)}
+{interval_literals}
   ]
 }}
 
