@@ -1,72 +1,60 @@
-# The Cure to the Loneliness Epidemic: Making the Shifted Lonely Runner Less Lonely for $18 \le n \le 41$
+# Exact Witnesses and Improved Bounds for the Shifted Lonely Runner Problem
 
-**Authors:** Shreyas Narayanan\*, Prahalad Srikanthan\*, Abhishek Sekar\* (*equal first authorship*)
+Shreyas Narayanan, Prahalad Srikanthan, and Abhishek Sekar (equal first authorship).
 
-This repository contains formally verified counterexamples to the Shifted Lonely Runner Conjecture (sLRC) for all 24 consecutive dimensions $n = 18, 19, \dots, 41$, together with the search code, exact rational verifier, Lean 4.19.0 pure-kernel formalization, and accompanying manuscript.
+[Manuscript](paper/main.pdf) · [LaTeX source](paper/main.tex) · [GPU Colab notebook](SLRC_GPU_Continuation.ipynb)
 
-## Background
+## Results
 
-Let $v_1, \dots, v_n$ be distinct positive integer velocities and $s_1, \dots, s_n \in \mathbb{R}/\mathbb{Z}$ be arbitrary initial shifts. Define the maximum loneliness of a stationary runner at $0$ as
-$$\gamma(\mathbf{v}; \mathbf{s}) := \max_{t \in [0, 1)} \min_{1 \le i \le n} \|s_i + v_i t\|,$$
-where $\|x\| := \min_{k \in \mathbb{Z}} |x - k|$. The Shifted Lonely Runner Conjecture asserted that $\gamma(\mathbf{v}; \mathbf{s}) \ge \frac{1}{n+1}$ for all $(\mathbf{v}, \mathbf{s})$.
+For $n$ distinct positive integer speeds $v_i$ and rational starting shifts $s_i$, the maximum loneliness is
 
-- **True** for $n \le 4$ (Alcantara, Criado, and Santos).
-- **False** for $5 \le n \le 17$ (Blanco, Criado, and Santos, [arXiv:2603.24784](https://arxiv.org/abs/2603.24784)).
-- **False** for $n \ge 95$ (Poliakova, [arXiv:2609.23952](https://arxiv.org/abs/2609.23952)).
-- **This work:** **False for all $18 \le n \le 41$**, closing 24 of the 77 previously open cases ($[18, 94]$) via 22 explicit rational interval-cover certificates verified in Lean 4.19.0 with zero Mathlib dependencies, zero `sorry`, and zero extra axioms.
+$$\gamma(\mathbf v;\mathbf s) = \max_{t\in[0,1)} \min_i \|s_i+v_it\|,$$
 
-## Verified Certificates ($n = 18 \dots 41$)
+where $\|x\|$ is the distance to the nearest integer. A shifted lonely runner counterexample has $\gamma<1/(n+1)$.
 
-| $n$ | Disproves | Speed Family | $\max_i v_i$ | Certified $\delta$ | $1/\delta$ | Intervals |
-|---:|:---:|:---:|---:|---:|---:|---:|
-| 18 | $[18]$ | consecutive | 18 | `13/250` | 19.2308 | 85 |
-| 19 | $[19]$ | consecutive | 19 | `49/1000` | 20.4082 | 95 |
-| 20 | $[20]$ | 5-smooth | 36 | `47/1000` | 21.2766 | 129 |
-| 21 | $[21]$ | consecutive | 21 | `29/639` | 22.0345 | 114 |
-| 22 | $[22, 23]$ | 7-smooth | 30 | `26/625` | 24.0385 | 155 |
-| 24 | $[24]$ | 7-smooth | 35 | `79/2000` | 25.3165 | 169 |
-| 25 | $[25, 26]$ | 7-smooth | 36 | `37/1000` | 27.0270 | 182 |
-| 27 | $[27]$ | 7-smooth | 42 | `71/2000` | 28.1690 | 206 |
-| 28 | $[28]$ | 7-smooth | 45 | `17/500` | 29.4118 | 235 |
-| 29 | $[29]$ | 7-smooth | 48 | `33/1000` | 30.3030 | 242 |
-| 30 | $[30]$ | 7-smooth | 60 | `4/125` | 31.2500 | 288 |
-| 31 | $[31]$ | 7-smooth | 50 | `39/1250` | 32.0513 | 279 |
-| 32 | $[32]$ | 7-smooth | 54 | `3/100` | 33.3333 | 303 |
-| 33 | $[33]$ | 7-smooth | 56 | `73/2500` | 34.2466 | 352 |
-| 34 | $[34]$ | 7-smooth | 60 | `57/2000` | 35.0877 | 370 |
-| 35 | $[35]$ | 7-smooth | 63 | `11/400` | 36.3636 | 388 |
-| 36 | $[36]$ | 7-smooth | 64 | `27/1000` | 37.0370 | 402 |
-| 37 | $[37]$ | 7-smooth | 70 | `78529725/2996830208` | 38.1617 | 430 |
-| 38 | $[38]$ | 7-smooth | 72 | `16/625` | 39.0625 | 468 |
-| 39 | $[39]$ | 11-smooth | 60 | `10/407` | 40.7000 | 433 |
-| 40 | $[40]$ | 11-smooth | 63 | `121/5000` | 41.3223 | 449 |
-| 41 | $[41]$ | 11-smooth | 64 | `119/5000` | 42.0168 | 486 |
+The 22 project witnesses cover all 24 sizes from $18$ through $41$. The certificates at $22$ and $25$ also cover $23$ and $26$ by appending distinct speeds. These sizes already had public counterexamples. Callens posted certificates for $18$–$38$ on October 31, 2026, and the Solved Conjectures collection curated by Cinna Davis published configurations through $57$ in November. [Callens preprint](https://doi.org/10.5281/zenodo.23842167) · [Davis collection](https://itsdavis.com/solved-conjectures/results/shifted-lonely-runner-counterexamples/)
 
-**Chaining note:** When a certificate for $n$ runners satisfies $\gamma(\mathbf{v}; \mathbf{s}) \le \delta < \frac{1}{m+1}$ with $m > n$, appending $m - n$ arbitrary distinct speeds preserves $\gamma \le \delta < \frac{1}{m+1}$, simultaneously disproving all $k \in [n, m]$. Thus our $n=22$ certificate also disproves $n=23$, and our $n=25$ certificate also disproves $n=26$.
+**Sixteen project witnesses improve on the lowest exact $\gamma$ in the corresponding reference rows we checked.** At $n=29$, the reciprocal $1/\gamma$ rises from $30.1492$ to $30.8891$. At $31$, $33$, and $38$, the project witnesses also use lower maximum speeds than their lowest-radius references. At $41$, our witness has maximum speed $64$ and exact $\gamma=3801/160000$, and the Davis witness has maximum speed $120$.
 
-## Repository Layout
+## Verify the results
 
-- `data/certificates_18_to_41.json`: Consolidated exact rational witnesses $(\mathbf{v}, \mathbf{s}, \delta)$ for all 22 certificates covering $n \in [18, 41]$.
-- `lean/SLRC_Verified.lean`: Standalone Lean 4.19.0 pure-kernel verification file (zero Mathlib, zero `sorry`, zero extra axioms).
-- `src/exact_verifier.py`: Exact `fractions.Fraction` greedy interval-cover verifier and exact $\gamma(\mathbf{v}; \mathbf{s})$ evaluator.
-- `src/verify_all.py`: One-command Python exact rational verification of all 24 cases.
-- `src/gen_lean.py` and `src/build_lean.py`: Generates `lean/SLRC_Verified.lean` directly from `data/certificates_18_to_41.json`.
-- `src/smooth_speeds.py`, `src/slp_polish.py`, `src/gpu_boxcar.py`, `src/gpu_hybrid_solver.py`: Search algorithms ($p$-smooth speed selection, GPU WalkSAT Folded-Boxcar global 1-opt, GPU Simultaneous Softmin-Hinge refinement, and Exact-SLP polishing).
-- `paper/main.tex`, `paper/references.bib`, and `paper/main.pdf`: Manuscript describing the method and verified results.
+Run the rational checks with Python 3.9 or newer and its standard library.
 
-## Quick Verification
-
-### 1. Exact Rational Verification in Python (< 1 second, stdlib only)
 ```bash
-python src/verify_all.py
+python3 src/verify_all.py --compare
+python3 src/continue_analysis.py --verify-only
 ```
 
-### 2. Formal Verification in Lean 4.19.0 (zero Mathlib, zero `sorry`)
+The first command verifies the original strict bounds and confirms the exact maxima of the project and reference configurations using rational interval covers and attaining times. The second verifies the 27 bundled public witnesses from $42$ through $94$.
+
+Replay the original strict upper-bound proofs in Lean 4.19.0.
+
 ```bash
 lean lean/SLRC_Verified.lean
 ```
-Expected output: exit code `0`, every `SLRC.cert_*_valid` theorem reports `does not depend on any axioms`, and the master soundness theorem `SLRC.cert_sound_all_rat` depends only on `[propext, Quot.sound]`.
 
-## License
+The certificate validity theorems are axiom-free. The rational soundness theorem uses `propext` and `Quot.sound`. The Lean file uses looser radii than the archived Python bounds in 12 records. Both sets of bounds satisfy the strict thresholds. Use `--lean-out` on the continuation script to generate standalone Lean certificates for any verified sizes in the requested range.
 
-MIT License (see `LICENSE`).
+## Continue the search
+
+The public certificates checked here cover $42$–$57$, $63$–$67$, and $79$–$84$. The remaining sizes in this inventory are **$58$–$62$, $68$–$78$, and $85$–$94$**. Poliakova's construction covers every $n\ge95$. [Later certificate sources](https://itsdavis.com/solved-conjectures/results/shifted-lonely-runner-counterexamples/source-check/) · [Poliakova](https://arxiv.org/abs/2609.23952)
+
+The December 25, 2026 CPU pass tried all 26 remaining sizes. Its closest candidate reached $1/\gamma\approx58.112788$ at $n=58$ against a target above $59$. The recorded search used one compute thread at a 40% duty cycle. [Run log](results/local_43_to_94.aUqRRk/search.log)
+
+The CPU search requires NumPy and SciPy. For CUDA, use the [standalone Colab notebook](SLRC_GPU_Continuation.ipynb) or add `--backend cuda` with a CUDA-enabled PyTorch installation. The search skips verified sizes and checkpoints each exact hit.
+
+```bash
+python3 src/continue_analysis.py --start 42 --end 94 --backend cpu \
+  --grid 4096 --bins 1024 --sweeps 12 --trials 1 --p-max 11 --seed 42
+```
+
+## Files and attribution
+
+| File | Purpose |
+| --- | --- |
+| [Project certificates](data/certificates_18_to_41.json) | Rational shifts, original bounds, and exact maxima with attaining times |
+| [Reference certificates](data/reference_certificates_18_to_41.json) | Callens and Davis configurations used in the comparison |
+| [Later public certificates](data/certificates_prior_42_to_94.json) | The 27 reverified public witnesses from $42$ through $94$ |
+| [Exact verifier](src/exact_verifier.py) and [Lean generator](src/gen_lean.py) | Rational interval cover checking and standalone proof generation |
+
+The project's code is under the [MIT License](LICENSE). Bundled reference and later witnesses retain their source links, attribution, and license in the data files.

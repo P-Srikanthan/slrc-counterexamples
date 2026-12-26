@@ -43,7 +43,8 @@ def smooth_vector(n: int, p_max: int) -> list[int]:
 
 
 def boxcar_1opt_worker(
-    args: tuple[list[int], float, int, int, int, int]
+    args: tuple[list[int], float, int, int, int, int],
+    warm_s: np.ndarray | None = None,
 ) -> tuple[float, float, np.ndarray]:
     """Run Folded-Boxcar Global 1-Opt (with dynamic weights + LNS) for fixed (v, delta),
     then polish with Fixed Exact-SLP!
@@ -79,11 +80,17 @@ def boxcar_1opt_worker(
         cov = np.minimum(phase, 1.0 - phase) <= delta
         return s_val, cov
 
-    # 1. Greedy initialization in random runner order
+    # Initialize an optional prefix from a previous witness, then place the rest.
     s = np.zeros(n, dtype=np.float64)
     rows = np.zeros((n, G), dtype=np.bool_)
     cnt = np.zeros(G, dtype=np.int32)
-    order = rng.permutation(n)
+    warm_count = 0 if warm_s is None else len(warm_s)
+    if warm_s is not None:
+        s[:warm_count] = np.mod(warm_s, 1.0)
+        phase = np.mod(s[:warm_count, None] + v[:warm_count, None] * t_grid, 1.0)
+        rows[:warm_count] = np.minimum(phase, 1.0 - phase) <= delta
+        cnt[:] = rows[:warm_count].sum(axis=0, dtype=np.int32)
+    order = warm_count + rng.permutation(n - warm_count)
     for i in order:
         w = (cnt == 0).astype(np.float64)
         if w.sum() == 0:
